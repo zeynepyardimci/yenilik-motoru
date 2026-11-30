@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "description": "Structured software engineering problem and contradiction catalog",
+    "version": "1.0"
+  },
+  "improving_problems": [
+    {
+      "id": "performance",
+      "label": "Performans",
+      "description": "Yanıt süresini azaltma ve işlem hızını artırma",
+      "triz_parameter_id": 9
+    },
+    {
+      "id": "scalability",
+      "label": "Ölçeklenebilirlik",
+      "description": "Artan yük altında sistemin esnek ve uyarlanabilir kalması",
+      "triz_parameter_id": 35
+    },
+    {
+      "id": "reliability",
+      "label": "Güvenilirlik",
+      "description": "Hata toleransı, kesintisiz çalışma ve kararlılık",
+      "triz_parameter_id": 27
+    },
+    {
+      "id": "maintainability",
+      "label": "Bakım kolaylığı",
+      "description": "Kodun anlaşılabilirliği, hata ayıklama ve değiştirilebilirlik",
+      "triz_parameter_id": 34
+    },
+    {
+      "id": "automation",
+      "label": "Otomasyon ve Geliştirme Hızı",
+      "description": "Tekrarlayan süreçlerin otomasyonu ve teslimat hızı",
+      "triz_parameter_id": 38
+    },
+    {
+      "id": "other",
+      "label": "Diğer",
+      "description": "Yukarıdaki kategorilerin dışında kalan problem",
+      "triz_parameter_id": null
+    }
+  ],
+  "worsening_contradictions": [
+    {
+      "id": "complexity",
+      "label": "Sistem karmaşıklığı",
+      "description": "Mimari ve kod tabanı karmaşıklığının artması",
+      "triz_parameter_id": 36
+    },
+    {
+      "id": "reliability_risk",
+      "label": "Güvenilirlik kaybı",
+      "description": "Hata riskinin veya tutarsızlığın artması",
+      "triz_parameter_id": 27
+    },
+    {
+      "id": "memory_cost",
+      "label": "Bellek ve kaynak tüketimi",
+      "description": "RAM, depolama veya bağımlılık miktarının artması",
+      "triz_parameter_id": 26
+    },
+    {
+      "id": "latency_risk",
+      "label": "Zaman ve gecikme kaybı",
+      "description": "Ek işlem veya bekleme sürelerinin artması",
+      "triz_parameter_id": 25
+    },
+    {
+      "id": "control_difficulty",
+      "label": "İzleme ve kontrol zorluğu",
+      "description": "Test etme, izleme ve denetlenebilirliğin zorlaşması",
+      "triz_parameter_id": 37
+    },
+    {
+      "id": "other",
+      "label": "Diğer",
+      "description": "Yukarıdaki çelişkilerin dışında kalan olumsuz etki",
+      "triz_parameter_id": null
+    }
+  ]
+}

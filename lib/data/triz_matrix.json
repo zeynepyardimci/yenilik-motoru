@@ -1,0 +1,11482 @@
+{
+  "metadata": {
+    "source": "magery-ai/triz-skill (3-copy cross-checked Altshuller 39x39 Contradiction Matrix)",
+    "verification_level": "cross_checked_three_copies",
+    "book_verified": false,
+    "verification_note": "Hucreler uc kopya (triz40.com, pytriz 0.4.0, G.S. Altshuller Foundation 1973 tablosu) arasinda capraz dogrulanmistir. Altshuller'in 1997 tarihli '40 Principles' birincil kitabiyla hucre-hucre dogrulama henuz yapilmamistir. Uc kopya arasinda uyusmazlik bulunan 29 hucre 'unverified' olarak birakilmistir.",
+    "references": [
+      "https://github.com/magery-ai/triz-skill/blob/main/skills/triz/data/contradiction-matrix.csv",
+      "https://github.com/magery-ai/triz-skill/blob/main/skills/triz/data/matrix-status.json",
+      "https://www.triz40.com/aff_Matrix_TRIZ.php",
+      "https://www.altshuller.ru/triz/technique2.asp",
+      "Altshuller, G. S. (1997). 40 Principles: TRIZ Keys to Technical Innovation (Primary source, not yet cell-checked)."
+    ],
+    "total_cells": 1521,
+    "verified_count": 1219,
+    "empty_verified_count": 234,
+    "unverified_count": 29,
+    "not_applicable_count": 39,
+    "disputed_cells": [
+      "2,29",
+      "4,16",
+      "5,11",
+      "9,1",
+      "9,29",
+      "12,11",
+      "12,19",
+      "13,18",
+      "14,33",
+      "14,36",
+      "15,36",
+      "17,23",
+      "18,22",
+      "19,9",
+      "21,12",
+      "21,23",
+      "25,5",
+      "26,27",
+      "28,31",
+      "29,7",
+      "29,22",
+      "32,4",
+      "35,37",
+      "35,39",
+      "36,10",
+      "37,10",
+      "37,21",
+      "39,30",
+      "39,33"
+    ]
+  },
+  "cells": {
+    "1,1": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "1,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "1,3": {
+      "principles": [
+        15,
+        8,
+        29,
+        34
+      ],
+      "status": "verified"
+    },
+    "1,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "1,5": {
+      "principles": [
+        29,
+        17,
+        38,
+        34
+      ],
+      "status": "verified"
+    },
+    "1,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "1,7": {
+      "principles": [
+        29,
+        2,
+        40,
+        28
+      ],
+      "status": "verified"
+    },
+    "1,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "1,9": {
+      "principles": [
+        2,
+        8,
+        15,
+        38
+      ],
+      "status": "verified"
+    },
+    "1,10": {
+      "principles": [
+        8,
+        10,
+        18,
+        37
+      ],
+      "status": "verified"
+    },
+    "1,11": {
+      "principles": [
+        10,
+        36,
+        37,
+        40
+      ],
+      "status": "verified"
+    },
+    "1,12": {
+      "principles": [
+        10,
+        14,
+        35,
+        40
+      ],
+      "status": "verified"
+    },
+    "1,13": {
+      "principles": [
+        1,
+        35,
+        19,
+        39
+      ],
+      "status": "verified"
+    },
+    "1,14": {
+      "principles": [
+        28,
+        27,
+        18,
+        40
+      ],
+      "status": "verified"
+    },
+    "1,15": {
+      "principles": [
+        5,
+        34,
+        31,
+        35
+      ],
+      "status": "verified"
+    },
+    "1,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "1,17": {
+      "principles": [
+        6,
+        29,
+        4,
+        38
+      ],
+      "status": "verified"
+    },
+    "1,18": {
+      "principles": [
+        19,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "1,19": {
+      "principles": [
+        35,
+        12,
+        34,
+        31
+      ],
+      "status": "verified"
+    },
+    "1,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "1,21": {
+      "principles": [
+        12,
+        36,
+        18,
+        31
+      ],
+      "status": "verified"
+    },
+    "1,22": {
+      "principles": [
+        6,
+        2,
+        34,
+        19
+      ],
+      "status": "verified"
+    },
+    "1,23": {
+      "principles": [
+        5,
+        35,
+        3,
+        31
+      ],
+      "status": "verified"
+    },
+    "1,24": {
+      "principles": [
+        10,
+        24,
+        35
+      ],
+      "status": "verified"
+    },
+    "1,25": {
+      "principles": [
+        10,
+        35,
+        20,
+        28
+      ],
+      "status": "verified"
+    },
+    "1,26": {
+      "principles": [
+        3,
+        26,
+        18,
+        31
+      ],
+      "status": "verified"
+    },
+    "1,27": {
+      "principles": [
+        1,
+        3,
+        11,
+        27
+      ],
+      "status": "verified"
+    },
+    "1,28": {
+      "principles": [
+        28,
+        27,
+        35,
+        26
+      ],
+      "status": "verified"
+    },
+    "1,29": {
+      "principles": [
+        28,
+        35,
+        26,
+        18
+      ],
+      "status": "verified"
+    },
+    "1,30": {
+      "principles": [
+        22,
+        21,
+        18,
+        27
+      ],
+      "status": "verified"
+    },
+    "1,31": {
+      "principles": [
+        22,
+        35,
+        31,
+        39
+      ],
+      "status": "verified"
+    },
+    "1,32": {
+      "principles": [
+        27,
+        28,
+        1,
+        36
+      ],
+      "status": "verified"
+    },
+    "1,33": {
+      "principles": [
+        35,
+        3,
+        2,
+        24
+      ],
+      "status": "verified"
+    },
+    "1,34": {
+      "principles": [
+        2,
+        27,
+        28,
+        11
+      ],
+      "status": "verified"
+    },
+    "1,35": {
+      "principles": [
+        29,
+        5,
+        15,
+        8
+      ],
+      "status": "verified"
+    },
+    "1,36": {
+      "principles": [
+        26,
+        30,
+        36,
+        34
+      ],
+      "status": "verified"
+    },
+    "1,37": {
+      "principles": [
+        28,
+        29,
+        26,
+        32
+      ],
+      "status": "verified"
+    },
+    "1,38": {
+      "principles": [
+        26,
+        35,
+        18,
+        19
+      ],
+      "status": "verified"
+    },
+    "1,39": {
+      "principles": [
+        35,
+        3,
+        24,
+        37
+      ],
+      "status": "verified"
+    },
+    "2,1": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,2": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "2,3": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,4": {
+      "principles": [
+        10,
+        1,
+        29,
+        35
+      ],
+      "status": "verified"
+    },
+    "2,5": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,6": {
+      "principles": [
+        35,
+        30,
+        13,
+        2
+      ],
+      "status": "verified"
+    },
+    "2,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,8": {
+      "principles": [
+        5,
+        35,
+        14,
+        2
+      ],
+      "status": "verified"
+    },
+    "2,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,10": {
+      "principles": [
+        8,
+        10,
+        19,
+        35
+      ],
+      "status": "verified"
+    },
+    "2,11": {
+      "principles": [
+        13,
+        29,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "2,12": {
+      "principles": [
+        13,
+        10,
+        29,
+        14
+      ],
+      "status": "verified"
+    },
+    "2,13": {
+      "principles": [
+        26,
+        39,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "2,14": {
+      "principles": [
+        28,
+        2,
+        10,
+        27
+      ],
+      "status": "verified"
+    },
+    "2,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,16": {
+      "principles": [
+        2,
+        27,
+        19,
+        6
+      ],
+      "status": "verified"
+    },
+    "2,17": {
+      "principles": [
+        28,
+        19,
+        32,
+        22
+      ],
+      "status": "verified"
+    },
+    "2,18": {
+      "principles": [
+        19,
+        32,
+        35
+      ],
+      "status": "verified"
+    },
+    "2,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "2,20": {
+      "principles": [
+        18,
+        19,
+        28,
+        1
+      ],
+      "status": "verified"
+    },
+    "2,21": {
+      "principles": [
+        15,
+        19,
+        18,
+        22
+      ],
+      "status": "verified"
+    },
+    "2,22": {
+      "principles": [
+        18,
+        19,
+        28,
+        15
+      ],
+      "status": "verified"
+    },
+    "2,23": {
+      "principles": [
+        5,
+        8,
+        13,
+        30
+      ],
+      "status": "verified"
+    },
+    "2,24": {
+      "principles": [
+        10,
+        15,
+        35
+      ],
+      "status": "verified"
+    },
+    "2,25": {
+      "principles": [
+        10,
+        20,
+        35,
+        26
+      ],
+      "status": "verified"
+    },
+    "2,26": {
+      "principles": [
+        19,
+        6,
+        18,
+        26
+      ],
+      "status": "verified"
+    },
+    "2,27": {
+      "principles": [
+        10,
+        28,
+        8,
+        3
+      ],
+      "status": "verified"
+    },
+    "2,28": {
+      "principles": [
+        18,
+        26,
+        28
+      ],
+      "status": "verified"
+    },
+    "2,29": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "2,30": {
+      "principles": [
+        2,
+        19,
+        22,
+        37
+      ],
+      "status": "verified"
+    },
+    "2,31": {
+      "principles": [
+        35,
+        22,
+        1,
+        39
+      ],
+      "status": "verified"
+    },
+    "2,32": {
+      "principles": [
+        28,
+        1,
+        9
+      ],
+      "status": "verified"
+    },
+    "2,33": {
+      "principles": [
+        6,
+        13,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "2,34": {
+      "principles": [
+        2,
+        27,
+        28,
+        11
+      ],
+      "status": "verified"
+    },
+    "2,35": {
+      "principles": [
+        19,
+        15,
+        29
+      ],
+      "status": "verified"
+    },
+    "2,36": {
+      "principles": [
+        1,
+        10,
+        26,
+        39
+      ],
+      "status": "verified"
+    },
+    "2,37": {
+      "principles": [
+        25,
+        28,
+        17,
+        15
+      ],
+      "status": "verified"
+    },
+    "2,38": {
+      "principles": [
+        2,
+        26,
+        35
+      ],
+      "status": "verified"
+    },
+    "2,39": {
+      "principles": [
+        1,
+        28,
+        15,
+        35
+      ],
+      "status": "verified"
+    },
+    "3,1": {
+      "principles": [
+        8,
+        15,
+        29,
+        34
+      ],
+      "status": "verified"
+    },
+    "3,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "3,3": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "3,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "3,5": {
+      "principles": [
+        15,
+        17,
+        4
+      ],
+      "status": "verified"
+    },
+    "3,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "3,7": {
+      "principles": [
+        7,
+        17,
+        4,
+        35
+      ],
+      "status": "verified"
+    },
+    "3,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "3,9": {
+      "principles": [
+        13,
+        4,
+        8
+      ],
+      "status": "verified"
+    },
+    "3,10": {
+      "principles": [
+        17,
+        10,
+        4
+      ],
+      "status": "verified"
+    },
+    "3,11": {
+      "principles": [
+        1,
+        8,
+        35
+      ],
+      "status": "verified"
+    },
+    "3,12": {
+      "principles": [
+        1,
+        8,
+        10,
+        29
+      ],
+      "status": "verified"
+    },
+    "3,13": {
+      "principles": [
+        1,
+        8,
+        15,
+        34
+      ],
+      "status": "verified"
+    },
+    "3,14": {
+      "principles": [
+        8,
+        35,
+        29,
+        34
+      ],
+      "status": "verified"
+    },
+    "3,15": {
+      "principles": [
+        19
+      ],
+      "status": "verified"
+    },
+    "3,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "3,17": {
+      "principles": [
+        10,
+        15,
+        19
+      ],
+      "status": "verified"
+    },
+    "3,18": {
+      "principles": [
+        32
+      ],
+      "status": "verified"
+    },
+    "3,19": {
+      "principles": [
+        8,
+        35,
+        24
+      ],
+      "status": "verified"
+    },
+    "3,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "3,21": {
+      "principles": [
+        1,
+        35
+      ],
+      "status": "verified"
+    },
+    "3,22": {
+      "principles": [
+        7,
+        2,
+        35,
+        39
+      ],
+      "status": "verified"
+    },
+    "3,23": {
+      "principles": [
+        4,
+        29,
+        23,
+        10
+      ],
+      "status": "verified"
+    },
+    "3,24": {
+      "principles": [
+        1,
+        24
+      ],
+      "status": "verified"
+    },
+    "3,25": {
+      "principles": [
+        15,
+        2,
+        29
+      ],
+      "status": "verified"
+    },
+    "3,26": {
+      "principles": [
+        29,
+        35
+      ],
+      "status": "verified"
+    },
+    "3,27": {
+      "principles": [
+        10,
+        14,
+        29,
+        40
+      ],
+      "status": "verified"
+    },
+    "3,28": {
+      "principles": [
+        28,
+        32,
+        4
+      ],
+      "status": "verified"
+    },
+    "3,29": {
+      "principles": [
+        10,
+        28,
+        29,
+        37
+      ],
+      "status": "verified"
+    },
+    "3,30": {
+      "principles": [
+        1,
+        15,
+        17,
+        24
+      ],
+      "status": "verified"
+    },
+    "3,31": {
+      "principles": [
+        17,
+        15
+      ],
+      "status": "verified"
+    },
+    "3,32": {
+      "principles": [
+        1,
+        29,
+        17
+      ],
+      "status": "verified"
+    },
+    "3,33": {
+      "principles": [
+        15,
+        29,
+        35,
+        4
+      ],
+      "status": "verified"
+    },
+    "3,34": {
+      "principles": [
+        1,
+        28,
+        10
+      ],
+      "status": "verified"
+    },
+    "3,35": {
+      "principles": [
+        14,
+        15,
+        1,
+        16
+      ],
+      "status": "verified"
+    },
+    "3,36": {
+      "principles": [
+        1,
+        19,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "3,37": {
+      "principles": [
+        35,
+        1,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "3,38": {
+      "principles": [
+        17,
+        24,
+        26,
+        16
+      ],
+      "status": "verified"
+    },
+    "3,39": {
+      "principles": [
+        14,
+        4,
+        28,
+        29
+      ],
+      "status": "verified"
+    },
+    "4,1": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,2": {
+      "principles": [
+        35,
+        28,
+        40,
+        29
+      ],
+      "status": "verified"
+    },
+    "4,3": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,4": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "4,5": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,6": {
+      "principles": [
+        17,
+        7,
+        10,
+        40
+      ],
+      "status": "verified"
+    },
+    "4,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,8": {
+      "principles": [
+        35,
+        8,
+        2,
+        14
+      ],
+      "status": "verified"
+    },
+    "4,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,10": {
+      "principles": [
+        28,
+        10
+      ],
+      "status": "verified"
+    },
+    "4,11": {
+      "principles": [
+        1,
+        14,
+        35
+      ],
+      "status": "verified"
+    },
+    "4,12": {
+      "principles": [
+        13,
+        14,
+        15,
+        7
+      ],
+      "status": "verified"
+    },
+    "4,13": {
+      "principles": [
+        39,
+        37,
+        35
+      ],
+      "status": "verified"
+    },
+    "4,14": {
+      "principles": [
+        15,
+        14,
+        28,
+        26
+      ],
+      "status": "verified"
+    },
+    "4,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,16": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "4,17": {
+      "principles": [
+        3,
+        35,
+        38,
+        18
+      ],
+      "status": "verified"
+    },
+    "4,18": {
+      "principles": [
+        3,
+        25
+      ],
+      "status": "verified"
+    },
+    "4,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,21": {
+      "principles": [
+        12,
+        8
+      ],
+      "status": "verified"
+    },
+    "4,22": {
+      "principles": [
+        6,
+        28
+      ],
+      "status": "verified"
+    },
+    "4,23": {
+      "principles": [
+        10,
+        28,
+        24,
+        35
+      ],
+      "status": "verified"
+    },
+    "4,24": {
+      "principles": [
+        24,
+        26
+      ],
+      "status": "verified"
+    },
+    "4,25": {
+      "principles": [
+        30,
+        29,
+        14
+      ],
+      "status": "verified"
+    },
+    "4,26": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,27": {
+      "principles": [
+        15,
+        29,
+        28
+      ],
+      "status": "verified"
+    },
+    "4,28": {
+      "principles": [
+        32,
+        28,
+        3
+      ],
+      "status": "verified"
+    },
+    "4,29": {
+      "principles": [
+        2,
+        32,
+        10
+      ],
+      "status": "verified"
+    },
+    "4,30": {
+      "principles": [
+        1,
+        18
+      ],
+      "status": "verified"
+    },
+    "4,31": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,32": {
+      "principles": [
+        15,
+        17,
+        27
+      ],
+      "status": "verified"
+    },
+    "4,33": {
+      "principles": [
+        2,
+        25
+      ],
+      "status": "verified"
+    },
+    "4,34": {
+      "principles": [
+        3
+      ],
+      "status": "verified"
+    },
+    "4,35": {
+      "principles": [
+        1,
+        35
+      ],
+      "status": "verified"
+    },
+    "4,36": {
+      "principles": [
+        1,
+        26
+      ],
+      "status": "verified"
+    },
+    "4,37": {
+      "principles": [
+        26
+      ],
+      "status": "verified"
+    },
+    "4,38": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "4,39": {
+      "principles": [
+        30,
+        14,
+        7,
+        26
+      ],
+      "status": "verified"
+    },
+    "5,1": {
+      "principles": [
+        2,
+        17,
+        29,
+        4
+      ],
+      "status": "verified"
+    },
+    "5,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "5,3": {
+      "principles": [
+        14,
+        15,
+        18,
+        4
+      ],
+      "status": "verified"
+    },
+    "5,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "5,5": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "5,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "5,7": {
+      "principles": [
+        7,
+        14,
+        17,
+        4
+      ],
+      "status": "verified"
+    },
+    "5,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "5,9": {
+      "principles": [
+        29,
+        30,
+        4,
+        34
+      ],
+      "status": "verified"
+    },
+    "5,10": {
+      "principles": [
+        19,
+        30,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "5,11": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "5,12": {
+      "principles": [
+        5,
+        34,
+        29,
+        4
+      ],
+      "status": "verified"
+    },
+    "5,13": {
+      "principles": [
+        11,
+        2,
+        13,
+        39
+      ],
+      "status": "verified"
+    },
+    "5,14": {
+      "principles": [
+        3,
+        15,
+        40,
+        14
+      ],
+      "status": "verified"
+    },
+    "5,15": {
+      "principles": [
+        6,
+        3
+      ],
+      "status": "verified"
+    },
+    "5,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "5,17": {
+      "principles": [
+        2,
+        15,
+        16
+      ],
+      "status": "verified"
+    },
+    "5,18": {
+      "principles": [
+        15,
+        32,
+        19,
+        13
+      ],
+      "status": "verified"
+    },
+    "5,19": {
+      "principles": [
+        19,
+        32
+      ],
+      "status": "verified"
+    },
+    "5,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "5,21": {
+      "principles": [
+        19,
+        10,
+        32,
+        18
+      ],
+      "status": "verified"
+    },
+    "5,22": {
+      "principles": [
+        15,
+        17,
+        30,
+        26
+      ],
+      "status": "verified"
+    },
+    "5,23": {
+      "principles": [
+        10,
+        35,
+        2,
+        39
+      ],
+      "status": "verified"
+    },
+    "5,24": {
+      "principles": [
+        30,
+        26
+      ],
+      "status": "verified"
+    },
+    "5,25": {
+      "principles": [
+        26,
+        4
+      ],
+      "status": "verified"
+    },
+    "5,26": {
+      "principles": [
+        29,
+        30,
+        6,
+        13
+      ],
+      "status": "verified"
+    },
+    "5,27": {
+      "principles": [
+        29,
+        9
+      ],
+      "status": "verified"
+    },
+    "5,28": {
+      "principles": [
+        26,
+        28,
+        32,
+        3
+      ],
+      "status": "verified"
+    },
+    "5,29": {
+      "principles": [
+        2,
+        32
+      ],
+      "status": "verified"
+    },
+    "5,30": {
+      "principles": [
+        22,
+        33,
+        28,
+        1
+      ],
+      "status": "verified"
+    },
+    "5,31": {
+      "principles": [
+        17,
+        2,
+        18,
+        39
+      ],
+      "status": "verified"
+    },
+    "5,32": {
+      "principles": [
+        13,
+        1,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "5,33": {
+      "principles": [
+        15,
+        17,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "5,34": {
+      "principles": [
+        15,
+        13,
+        10,
+        1
+      ],
+      "status": "verified"
+    },
+    "5,35": {
+      "principles": [
+        15,
+        30
+      ],
+      "status": "verified"
+    },
+    "5,36": {
+      "principles": [
+        14,
+        1,
+        13
+      ],
+      "status": "verified"
+    },
+    "5,37": {
+      "principles": [
+        2,
+        36,
+        26,
+        18
+      ],
+      "status": "verified"
+    },
+    "5,38": {
+      "principles": [
+        14,
+        30,
+        28,
+        23
+      ],
+      "status": "verified"
+    },
+    "5,39": {
+      "principles": [
+        10,
+        26,
+        34,
+        2
+      ],
+      "status": "verified"
+    },
+    "6,1": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,2": {
+      "principles": [
+        30,
+        2,
+        14,
+        18
+      ],
+      "status": "verified"
+    },
+    "6,3": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,4": {
+      "principles": [
+        26,
+        7,
+        9,
+        39
+      ],
+      "status": "verified"
+    },
+    "6,5": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,6": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "6,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,10": {
+      "principles": [
+        1,
+        18,
+        35,
+        36
+      ],
+      "status": "verified"
+    },
+    "6,11": {
+      "principles": [
+        10,
+        15,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "6,12": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,13": {
+      "principles": [
+        2,
+        38
+      ],
+      "status": "verified"
+    },
+    "6,14": {
+      "principles": [
+        40
+      ],
+      "status": "verified"
+    },
+    "6,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,16": {
+      "principles": [
+        2,
+        10,
+        19,
+        30
+      ],
+      "status": "verified"
+    },
+    "6,17": {
+      "principles": [
+        35,
+        39,
+        38
+      ],
+      "status": "verified"
+    },
+    "6,18": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "6,21": {
+      "principles": [
+        17,
+        32
+      ],
+      "status": "verified"
+    },
+    "6,22": {
+      "principles": [
+        17,
+        7,
+        30
+      ],
+      "status": "verified"
+    },
+    "6,23": {
+      "principles": [
+        10,
+        14,
+        18,
+        39
+      ],
+      "status": "verified"
+    },
+    "6,24": {
+      "principles": [
+        30,
+        16
+      ],
+      "status": "verified"
+    },
+    "6,25": {
+      "principles": [
+        10,
+        35,
+        4,
+        18
+      ],
+      "status": "verified"
+    },
+    "6,26": {
+      "principles": [
+        2,
+        18,
+        40,
+        4
+      ],
+      "status": "verified"
+    },
+    "6,27": {
+      "principles": [
+        32,
+        35,
+        40,
+        4
+      ],
+      "status": "verified"
+    },
+    "6,28": {
+      "principles": [
+        26,
+        28,
+        32,
+        3
+      ],
+      "status": "verified"
+    },
+    "6,29": {
+      "principles": [
+        2,
+        29,
+        18,
+        36
+      ],
+      "status": "verified"
+    },
+    "6,30": {
+      "principles": [
+        27,
+        2,
+        39,
+        35
+      ],
+      "status": "verified"
+    },
+    "6,31": {
+      "principles": [
+        22,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "6,32": {
+      "principles": [
+        40,
+        16
+      ],
+      "status": "verified"
+    },
+    "6,33": {
+      "principles": [
+        16,
+        4
+      ],
+      "status": "verified"
+    },
+    "6,34": {
+      "principles": [
+        16
+      ],
+      "status": "verified"
+    },
+    "6,35": {
+      "principles": [
+        15,
+        16
+      ],
+      "status": "verified"
+    },
+    "6,36": {
+      "principles": [
+        1,
+        18,
+        36
+      ],
+      "status": "verified"
+    },
+    "6,37": {
+      "principles": [
+        2,
+        35,
+        30,
+        18
+      ],
+      "status": "verified"
+    },
+    "6,38": {
+      "principles": [
+        23
+      ],
+      "status": "verified"
+    },
+    "6,39": {
+      "principles": [
+        10,
+        15,
+        17,
+        7
+      ],
+      "status": "verified"
+    },
+    "7,1": {
+      "principles": [
+        2,
+        26,
+        29,
+        40
+      ],
+      "status": "verified"
+    },
+    "7,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "7,3": {
+      "principles": [
+        1,
+        7,
+        4,
+        35
+      ],
+      "status": "verified"
+    },
+    "7,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "7,5": {
+      "principles": [
+        1,
+        7,
+        4,
+        17
+      ],
+      "status": "verified"
+    },
+    "7,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "7,7": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "7,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "7,9": {
+      "principles": [
+        29,
+        4,
+        38,
+        34
+      ],
+      "status": "verified"
+    },
+    "7,10": {
+      "principles": [
+        15,
+        35,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "7,11": {
+      "principles": [
+        6,
+        35,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "7,12": {
+      "principles": [
+        1,
+        15,
+        29,
+        4
+      ],
+      "status": "verified"
+    },
+    "7,13": {
+      "principles": [
+        28,
+        10,
+        1,
+        39
+      ],
+      "status": "verified"
+    },
+    "7,14": {
+      "principles": [
+        9,
+        14,
+        15,
+        7
+      ],
+      "status": "verified"
+    },
+    "7,15": {
+      "principles": [
+        6,
+        35,
+        4
+      ],
+      "status": "verified"
+    },
+    "7,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "7,17": {
+      "principles": [
+        34,
+        39,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "7,18": {
+      "principles": [
+        2,
+        13,
+        10
+      ],
+      "status": "verified"
+    },
+    "7,19": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "7,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "7,21": {
+      "principles": [
+        35,
+        6,
+        13,
+        18
+      ],
+      "status": "verified"
+    },
+    "7,22": {
+      "principles": [
+        7,
+        15,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "7,23": {
+      "principles": [
+        36,
+        39,
+        34,
+        10
+      ],
+      "status": "verified"
+    },
+    "7,24": {
+      "principles": [
+        2,
+        22
+      ],
+      "status": "verified"
+    },
+    "7,25": {
+      "principles": [
+        2,
+        6,
+        34,
+        10
+      ],
+      "status": "verified"
+    },
+    "7,26": {
+      "principles": [
+        29,
+        30,
+        7
+      ],
+      "status": "verified"
+    },
+    "7,27": {
+      "principles": [
+        14,
+        1,
+        40,
+        11
+      ],
+      "status": "verified"
+    },
+    "7,28": {
+      "principles": [
+        25,
+        26,
+        28
+      ],
+      "status": "verified"
+    },
+    "7,29": {
+      "principles": [
+        25,
+        28,
+        2,
+        16
+      ],
+      "status": "verified"
+    },
+    "7,30": {
+      "principles": [
+        22,
+        21,
+        27,
+        35
+      ],
+      "status": "verified"
+    },
+    "7,31": {
+      "principles": [
+        17,
+        2,
+        40,
+        1
+      ],
+      "status": "verified"
+    },
+    "7,32": {
+      "principles": [
+        29,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "7,33": {
+      "principles": [
+        15,
+        13,
+        30,
+        12
+      ],
+      "status": "verified"
+    },
+    "7,34": {
+      "principles": [
+        10
+      ],
+      "status": "verified"
+    },
+    "7,35": {
+      "principles": [
+        15,
+        29
+      ],
+      "status": "verified"
+    },
+    "7,36": {
+      "principles": [
+        26,
+        1
+      ],
+      "status": "verified"
+    },
+    "7,37": {
+      "principles": [
+        29,
+        26,
+        4
+      ],
+      "status": "verified"
+    },
+    "7,38": {
+      "principles": [
+        35,
+        34,
+        16,
+        24
+      ],
+      "status": "verified"
+    },
+    "7,39": {
+      "principles": [
+        10,
+        6,
+        2,
+        34
+      ],
+      "status": "verified"
+    },
+    "8,1": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,2": {
+      "principles": [
+        35,
+        10,
+        19,
+        14
+      ],
+      "status": "verified"
+    },
+    "8,3": {
+      "principles": [
+        19,
+        14
+      ],
+      "status": "verified"
+    },
+    "8,4": {
+      "principles": [
+        35,
+        8,
+        2,
+        14
+      ],
+      "status": "verified"
+    },
+    "8,5": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,8": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "8,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,10": {
+      "principles": [
+        2,
+        18,
+        37
+      ],
+      "status": "verified"
+    },
+    "8,11": {
+      "principles": [
+        24,
+        35
+      ],
+      "status": "verified"
+    },
+    "8,12": {
+      "principles": [
+        7,
+        2,
+        35
+      ],
+      "status": "verified"
+    },
+    "8,13": {
+      "principles": [
+        34,
+        28,
+        35,
+        40
+      ],
+      "status": "verified"
+    },
+    "8,14": {
+      "principles": [
+        9,
+        14,
+        17,
+        15
+      ],
+      "status": "verified"
+    },
+    "8,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,16": {
+      "principles": [
+        35,
+        34,
+        38
+      ],
+      "status": "verified"
+    },
+    "8,17": {
+      "principles": [
+        35,
+        6,
+        4
+      ],
+      "status": "verified"
+    },
+    "8,18": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,21": {
+      "principles": [
+        30,
+        6
+      ],
+      "status": "verified"
+    },
+    "8,22": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,23": {
+      "principles": [
+        10,
+        39,
+        35,
+        34
+      ],
+      "status": "verified"
+    },
+    "8,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,25": {
+      "principles": [
+        35,
+        16,
+        32,
+        18
+      ],
+      "status": "verified"
+    },
+    "8,26": {
+      "principles": [
+        35,
+        3
+      ],
+      "status": "verified"
+    },
+    "8,27": {
+      "principles": [
+        2,
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "8,28": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,29": {
+      "principles": [
+        35,
+        10,
+        25
+      ],
+      "status": "verified"
+    },
+    "8,30": {
+      "principles": [
+        34,
+        39,
+        19,
+        27
+      ],
+      "status": "verified"
+    },
+    "8,31": {
+      "principles": [
+        30,
+        18,
+        35,
+        4
+      ],
+      "status": "verified"
+    },
+    "8,32": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "8,33": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,34": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "8,35": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,36": {
+      "principles": [
+        1,
+        31
+      ],
+      "status": "verified"
+    },
+    "8,37": {
+      "principles": [
+        2,
+        17,
+        26
+      ],
+      "status": "verified"
+    },
+    "8,38": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "8,39": {
+      "principles": [
+        35,
+        37,
+        10,
+        2
+      ],
+      "status": "verified"
+    },
+    "9,1": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "9,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,3": {
+      "principles": [
+        13,
+        14,
+        8
+      ],
+      "status": "verified"
+    },
+    "9,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,5": {
+      "principles": [
+        29,
+        30,
+        34
+      ],
+      "status": "verified"
+    },
+    "9,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,7": {
+      "principles": [
+        7,
+        29,
+        34
+      ],
+      "status": "verified"
+    },
+    "9,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,9": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "9,10": {
+      "principles": [
+        13,
+        28,
+        15,
+        19
+      ],
+      "status": "verified"
+    },
+    "9,11": {
+      "principles": [
+        6,
+        18,
+        38,
+        40
+      ],
+      "status": "verified"
+    },
+    "9,12": {
+      "principles": [
+        35,
+        15,
+        18,
+        34
+      ],
+      "status": "verified"
+    },
+    "9,13": {
+      "principles": [
+        28,
+        33,
+        1,
+        18
+      ],
+      "status": "verified"
+    },
+    "9,14": {
+      "principles": [
+        8,
+        3,
+        26,
+        14
+      ],
+      "status": "verified"
+    },
+    "9,15": {
+      "principles": [
+        3,
+        19,
+        35,
+        5
+      ],
+      "status": "verified"
+    },
+    "9,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,17": {
+      "principles": [
+        28,
+        30,
+        36,
+        2
+      ],
+      "status": "verified"
+    },
+    "9,18": {
+      "principles": [
+        10,
+        13,
+        19
+      ],
+      "status": "verified"
+    },
+    "9,19": {
+      "principles": [
+        8,
+        15,
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "9,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,21": {
+      "principles": [
+        19,
+        35,
+        38,
+        2
+      ],
+      "status": "verified"
+    },
+    "9,22": {
+      "principles": [
+        14,
+        20,
+        19,
+        35
+      ],
+      "status": "verified"
+    },
+    "9,23": {
+      "principles": [
+        10,
+        13,
+        28,
+        38
+      ],
+      "status": "verified"
+    },
+    "9,24": {
+      "principles": [
+        13,
+        26
+      ],
+      "status": "verified"
+    },
+    "9,25": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "9,26": {
+      "principles": [
+        10,
+        19,
+        29,
+        38
+      ],
+      "status": "verified"
+    },
+    "9,27": {
+      "principles": [
+        11,
+        35,
+        27,
+        28
+      ],
+      "status": "verified"
+    },
+    "9,28": {
+      "principles": [
+        28,
+        32,
+        1,
+        24
+      ],
+      "status": "verified"
+    },
+    "9,29": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "9,30": {
+      "principles": [
+        1,
+        28,
+        35,
+        23
+      ],
+      "status": "verified"
+    },
+    "9,31": {
+      "principles": [
+        2,
+        24,
+        35,
+        21
+      ],
+      "status": "verified"
+    },
+    "9,32": {
+      "principles": [
+        35,
+        13,
+        8,
+        1
+      ],
+      "status": "verified"
+    },
+    "9,33": {
+      "principles": [
+        32,
+        28,
+        13,
+        12
+      ],
+      "status": "verified"
+    },
+    "9,34": {
+      "principles": [
+        34,
+        2,
+        28,
+        27
+      ],
+      "status": "verified"
+    },
+    "9,35": {
+      "principles": [
+        15,
+        10,
+        26
+      ],
+      "status": "verified"
+    },
+    "9,36": {
+      "principles": [
+        10,
+        28,
+        4,
+        34
+      ],
+      "status": "verified"
+    },
+    "9,37": {
+      "principles": [
+        3,
+        34,
+        27,
+        16
+      ],
+      "status": "verified"
+    },
+    "9,38": {
+      "principles": [
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "9,39": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "10,1": {
+      "principles": [
+        8,
+        1,
+        37,
+        18
+      ],
+      "status": "verified"
+    },
+    "10,2": {
+      "principles": [
+        18,
+        13,
+        1,
+        28
+      ],
+      "status": "verified"
+    },
+    "10,3": {
+      "principles": [
+        17,
+        19,
+        9,
+        36
+      ],
+      "status": "verified"
+    },
+    "10,4": {
+      "principles": [
+        28,
+        10
+      ],
+      "status": "verified"
+    },
+    "10,5": {
+      "principles": [
+        19,
+        10,
+        15
+      ],
+      "status": "verified"
+    },
+    "10,6": {
+      "principles": [
+        1,
+        18,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "10,7": {
+      "principles": [
+        15,
+        9,
+        12,
+        37
+      ],
+      "status": "verified"
+    },
+    "10,8": {
+      "principles": [
+        2,
+        36,
+        18,
+        37
+      ],
+      "status": "verified"
+    },
+    "10,9": {
+      "principles": [
+        13,
+        28,
+        15,
+        12
+      ],
+      "status": "verified"
+    },
+    "10,10": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "10,11": {
+      "principles": [
+        18,
+        21,
+        11
+      ],
+      "status": "verified"
+    },
+    "10,12": {
+      "principles": [
+        10,
+        35,
+        40,
+        34
+      ],
+      "status": "verified"
+    },
+    "10,13": {
+      "principles": [
+        35,
+        10,
+        21
+      ],
+      "status": "verified"
+    },
+    "10,14": {
+      "principles": [
+        35,
+        10,
+        14,
+        27
+      ],
+      "status": "verified"
+    },
+    "10,15": {
+      "principles": [
+        19,
+        2
+      ],
+      "status": "verified"
+    },
+    "10,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "10,17": {
+      "principles": [
+        35,
+        10,
+        21
+      ],
+      "status": "verified"
+    },
+    "10,18": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "10,19": {
+      "principles": [
+        19,
+        17,
+        10
+      ],
+      "status": "verified"
+    },
+    "10,20": {
+      "principles": [
+        1,
+        16,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "10,21": {
+      "principles": [
+        19,
+        35,
+        18,
+        37
+      ],
+      "status": "verified"
+    },
+    "10,22": {
+      "principles": [
+        14,
+        15
+      ],
+      "status": "verified"
+    },
+    "10,23": {
+      "principles": [
+        8,
+        35,
+        40,
+        5
+      ],
+      "status": "verified"
+    },
+    "10,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "10,25": {
+      "principles": [
+        10,
+        37,
+        36
+      ],
+      "status": "verified"
+    },
+    "10,26": {
+      "principles": [
+        14,
+        29,
+        18,
+        36
+      ],
+      "status": "verified"
+    },
+    "10,27": {
+      "principles": [
+        3,
+        35,
+        13,
+        21
+      ],
+      "status": "verified"
+    },
+    "10,28": {
+      "principles": [
+        35,
+        10,
+        23,
+        24
+      ],
+      "status": "verified"
+    },
+    "10,29": {
+      "principles": [
+        28,
+        29,
+        37,
+        36
+      ],
+      "status": "verified"
+    },
+    "10,30": {
+      "principles": [
+        1,
+        35,
+        40,
+        18
+      ],
+      "status": "verified"
+    },
+    "10,31": {
+      "principles": [
+        13,
+        3,
+        36,
+        24
+      ],
+      "status": "verified"
+    },
+    "10,32": {
+      "principles": [
+        15,
+        37,
+        18,
+        1
+      ],
+      "status": "verified"
+    },
+    "10,33": {
+      "principles": [
+        1,
+        28,
+        3,
+        25
+      ],
+      "status": "verified"
+    },
+    "10,34": {
+      "principles": [
+        15,
+        1,
+        11
+      ],
+      "status": "verified"
+    },
+    "10,35": {
+      "principles": [
+        15,
+        17,
+        18,
+        20
+      ],
+      "status": "verified"
+    },
+    "10,36": {
+      "principles": [
+        26,
+        35,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "10,37": {
+      "principles": [
+        36,
+        37,
+        10,
+        19
+      ],
+      "status": "verified"
+    },
+    "10,38": {
+      "principles": [
+        2,
+        35
+      ],
+      "status": "verified"
+    },
+    "10,39": {
+      "principles": [
+        3,
+        28,
+        35,
+        37
+      ],
+      "status": "verified"
+    },
+    "11,1": {
+      "principles": [
+        10,
+        36,
+        37,
+        40
+      ],
+      "status": "verified"
+    },
+    "11,2": {
+      "principles": [
+        13,
+        29,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "11,3": {
+      "principles": [
+        35,
+        10,
+        36
+      ],
+      "status": "verified"
+    },
+    "11,4": {
+      "principles": [
+        35,
+        1,
+        14,
+        16
+      ],
+      "status": "verified"
+    },
+    "11,5": {
+      "principles": [
+        10,
+        15,
+        36,
+        28
+      ],
+      "status": "verified"
+    },
+    "11,6": {
+      "principles": [
+        10,
+        15,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "11,7": {
+      "principles": [
+        6,
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "11,8": {
+      "principles": [
+        35,
+        24
+      ],
+      "status": "verified"
+    },
+    "11,9": {
+      "principles": [
+        6,
+        35,
+        36
+      ],
+      "status": "verified"
+    },
+    "11,10": {
+      "principles": [
+        36,
+        35,
+        21
+      ],
+      "status": "verified"
+    },
+    "11,11": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "11,12": {
+      "principles": [
+        35,
+        4,
+        15,
+        10
+      ],
+      "status": "verified"
+    },
+    "11,13": {
+      "principles": [
+        35,
+        33,
+        2,
+        40
+      ],
+      "status": "verified"
+    },
+    "11,14": {
+      "principles": [
+        9,
+        18,
+        3,
+        40
+      ],
+      "status": "verified"
+    },
+    "11,15": {
+      "principles": [
+        19,
+        3,
+        27
+      ],
+      "status": "verified"
+    },
+    "11,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "11,17": {
+      "principles": [
+        35,
+        39,
+        19,
+        2
+      ],
+      "status": "verified"
+    },
+    "11,18": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "11,19": {
+      "principles": [
+        14,
+        24,
+        10,
+        37
+      ],
+      "status": "verified"
+    },
+    "11,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "11,21": {
+      "principles": [
+        10,
+        35,
+        14
+      ],
+      "status": "verified"
+    },
+    "11,22": {
+      "principles": [
+        2,
+        36,
+        25
+      ],
+      "status": "verified"
+    },
+    "11,23": {
+      "principles": [
+        10,
+        36,
+        3,
+        37
+      ],
+      "status": "verified"
+    },
+    "11,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "11,25": {
+      "principles": [
+        37,
+        36,
+        4
+      ],
+      "status": "verified"
+    },
+    "11,26": {
+      "principles": [
+        10,
+        14,
+        36
+      ],
+      "status": "verified"
+    },
+    "11,27": {
+      "principles": [
+        10,
+        13,
+        19,
+        35
+      ],
+      "status": "verified"
+    },
+    "11,28": {
+      "principles": [
+        6,
+        28,
+        25
+      ],
+      "status": "verified"
+    },
+    "11,29": {
+      "principles": [
+        3,
+        35
+      ],
+      "status": "verified"
+    },
+    "11,30": {
+      "principles": [
+        22,
+        2,
+        37
+      ],
+      "status": "verified"
+    },
+    "11,31": {
+      "principles": [
+        2,
+        33,
+        27,
+        18
+      ],
+      "status": "verified"
+    },
+    "11,32": {
+      "principles": [
+        1,
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "11,33": {
+      "principles": [
+        11
+      ],
+      "status": "verified"
+    },
+    "11,34": {
+      "principles": [
+        2
+      ],
+      "status": "verified"
+    },
+    "11,35": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "11,36": {
+      "principles": [
+        19,
+        1,
+        35
+      ],
+      "status": "verified"
+    },
+    "11,37": {
+      "principles": [
+        2,
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "11,38": {
+      "principles": [
+        35,
+        24
+      ],
+      "status": "verified"
+    },
+    "11,39": {
+      "principles": [
+        10,
+        14,
+        35,
+        37
+      ],
+      "status": "verified"
+    },
+    "12,1": {
+      "principles": [
+        8,
+        10,
+        29,
+        40
+      ],
+      "status": "verified"
+    },
+    "12,2": {
+      "principles": [
+        15,
+        10,
+        26,
+        3
+      ],
+      "status": "verified"
+    },
+    "12,3": {
+      "principles": [
+        29,
+        34,
+        5,
+        4
+      ],
+      "status": "verified"
+    },
+    "12,4": {
+      "principles": [
+        13,
+        14,
+        10,
+        7
+      ],
+      "status": "verified"
+    },
+    "12,5": {
+      "principles": [
+        5,
+        34,
+        4,
+        10
+      ],
+      "status": "verified"
+    },
+    "12,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "12,7": {
+      "principles": [
+        14,
+        4,
+        15,
+        22
+      ],
+      "status": "verified"
+    },
+    "12,8": {
+      "principles": [
+        7,
+        2,
+        35
+      ],
+      "status": "verified"
+    },
+    "12,9": {
+      "principles": [
+        35,
+        15,
+        34,
+        18
+      ],
+      "status": "verified"
+    },
+    "12,10": {
+      "principles": [
+        35,
+        10,
+        37,
+        40
+      ],
+      "status": "verified"
+    },
+    "12,11": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "12,12": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "12,13": {
+      "principles": [
+        33,
+        1,
+        18,
+        4
+      ],
+      "status": "verified"
+    },
+    "12,14": {
+      "principles": [
+        30,
+        14,
+        10,
+        40
+      ],
+      "status": "verified"
+    },
+    "12,15": {
+      "principles": [
+        14,
+        26,
+        9,
+        25
+      ],
+      "status": "verified"
+    },
+    "12,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "12,17": {
+      "principles": [
+        22,
+        14,
+        19,
+        32
+      ],
+      "status": "verified"
+    },
+    "12,18": {
+      "principles": [
+        13,
+        15,
+        32
+      ],
+      "status": "verified"
+    },
+    "12,19": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "12,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "12,21": {
+      "principles": [
+        4,
+        6,
+        2
+      ],
+      "status": "verified"
+    },
+    "12,22": {
+      "principles": [
+        14
+      ],
+      "status": "verified"
+    },
+    "12,23": {
+      "principles": [
+        35,
+        29,
+        3,
+        5
+      ],
+      "status": "verified"
+    },
+    "12,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "12,25": {
+      "principles": [
+        14,
+        10,
+        34,
+        17
+      ],
+      "status": "verified"
+    },
+    "12,26": {
+      "principles": [
+        36,
+        22
+      ],
+      "status": "verified"
+    },
+    "12,27": {
+      "principles": [
+        10,
+        40,
+        16
+      ],
+      "status": "verified"
+    },
+    "12,28": {
+      "principles": [
+        28,
+        32,
+        1
+      ],
+      "status": "verified"
+    },
+    "12,29": {
+      "principles": [
+        32,
+        30,
+        40
+      ],
+      "status": "verified"
+    },
+    "12,30": {
+      "principles": [
+        22,
+        1,
+        2,
+        35
+      ],
+      "status": "verified"
+    },
+    "12,31": {
+      "principles": [
+        35,
+        1
+      ],
+      "status": "verified"
+    },
+    "12,32": {
+      "principles": [
+        1,
+        32,
+        17,
+        28
+      ],
+      "status": "verified"
+    },
+    "12,33": {
+      "principles": [
+        32,
+        15,
+        26
+      ],
+      "status": "verified"
+    },
+    "12,34": {
+      "principles": [
+        2,
+        13,
+        1
+      ],
+      "status": "verified"
+    },
+    "12,35": {
+      "principles": [
+        1,
+        15,
+        29
+      ],
+      "status": "verified"
+    },
+    "12,36": {
+      "principles": [
+        16,
+        29,
+        1,
+        28
+      ],
+      "status": "verified"
+    },
+    "12,37": {
+      "principles": [
+        15,
+        13,
+        39
+      ],
+      "status": "verified"
+    },
+    "12,38": {
+      "principles": [
+        15,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "12,39": {
+      "principles": [
+        17,
+        26,
+        34,
+        10
+      ],
+      "status": "verified"
+    },
+    "13,1": {
+      "principles": [
+        21,
+        35,
+        2,
+        39
+      ],
+      "status": "verified"
+    },
+    "13,2": {
+      "principles": [
+        26,
+        39,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "13,3": {
+      "principles": [
+        13,
+        15,
+        1,
+        28
+      ],
+      "status": "verified"
+    },
+    "13,4": {
+      "principles": [
+        37
+      ],
+      "status": "verified"
+    },
+    "13,5": {
+      "principles": [
+        2,
+        11,
+        13
+      ],
+      "status": "verified"
+    },
+    "13,6": {
+      "principles": [
+        39
+      ],
+      "status": "verified"
+    },
+    "13,7": {
+      "principles": [
+        28,
+        10,
+        19,
+        39
+      ],
+      "status": "verified"
+    },
+    "13,8": {
+      "principles": [
+        34,
+        28,
+        35,
+        40
+      ],
+      "status": "verified"
+    },
+    "13,9": {
+      "principles": [
+        33,
+        15,
+        28,
+        18
+      ],
+      "status": "verified"
+    },
+    "13,10": {
+      "principles": [
+        10,
+        35,
+        21,
+        16
+      ],
+      "status": "verified"
+    },
+    "13,11": {
+      "principles": [
+        2,
+        35,
+        40
+      ],
+      "status": "verified"
+    },
+    "13,12": {
+      "principles": [
+        22,
+        1,
+        18,
+        4
+      ],
+      "status": "verified"
+    },
+    "13,13": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "13,14": {
+      "principles": [
+        17,
+        9,
+        15
+      ],
+      "status": "verified"
+    },
+    "13,15": {
+      "principles": [
+        13,
+        27,
+        10,
+        35
+      ],
+      "status": "verified"
+    },
+    "13,16": {
+      "principles": [
+        39,
+        3,
+        35,
+        23
+      ],
+      "status": "verified"
+    },
+    "13,17": {
+      "principles": [
+        35,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "13,18": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "13,19": {
+      "principles": [
+        13,
+        19
+      ],
+      "status": "verified"
+    },
+    "13,20": {
+      "principles": [
+        27,
+        4,
+        29,
+        18
+      ],
+      "status": "verified"
+    },
+    "13,21": {
+      "principles": [
+        32,
+        35,
+        27,
+        31
+      ],
+      "status": "verified"
+    },
+    "13,22": {
+      "principles": [
+        14,
+        2,
+        39,
+        6
+      ],
+      "status": "verified"
+    },
+    "13,23": {
+      "principles": [
+        2,
+        14,
+        30,
+        40
+      ],
+      "status": "verified"
+    },
+    "13,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "13,25": {
+      "principles": [
+        35,
+        27
+      ],
+      "status": "verified"
+    },
+    "13,26": {
+      "principles": [
+        15,
+        32,
+        35
+      ],
+      "status": "verified"
+    },
+    "13,27": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "13,28": {
+      "principles": [
+        13
+      ],
+      "status": "verified"
+    },
+    "13,29": {
+      "principles": [
+        18
+      ],
+      "status": "verified"
+    },
+    "13,30": {
+      "principles": [
+        35,
+        24,
+        30,
+        18
+      ],
+      "status": "verified"
+    },
+    "13,31": {
+      "principles": [
+        35,
+        40,
+        27,
+        39
+      ],
+      "status": "verified"
+    },
+    "13,32": {
+      "principles": [
+        35,
+        19
+      ],
+      "status": "verified"
+    },
+    "13,33": {
+      "principles": [
+        32,
+        35,
+        30
+      ],
+      "status": "verified"
+    },
+    "13,34": {
+      "principles": [
+        2,
+        35,
+        10,
+        16
+      ],
+      "status": "verified"
+    },
+    "13,35": {
+      "principles": [
+        35,
+        30,
+        34,
+        2
+      ],
+      "status": "verified"
+    },
+    "13,36": {
+      "principles": [
+        2,
+        35,
+        22,
+        26
+      ],
+      "status": "verified"
+    },
+    "13,37": {
+      "principles": [
+        35,
+        22,
+        39,
+        23
+      ],
+      "status": "verified"
+    },
+    "13,38": {
+      "principles": [
+        1,
+        8,
+        35
+      ],
+      "status": "verified"
+    },
+    "13,39": {
+      "principles": [
+        23,
+        35,
+        40,
+        3
+      ],
+      "status": "verified"
+    },
+    "14,1": {
+      "principles": [
+        1,
+        8,
+        40,
+        15
+      ],
+      "status": "verified"
+    },
+    "14,2": {
+      "principles": [
+        40,
+        26,
+        27,
+        1
+      ],
+      "status": "verified"
+    },
+    "14,3": {
+      "principles": [
+        1,
+        15,
+        8,
+        35
+      ],
+      "status": "verified"
+    },
+    "14,4": {
+      "principles": [
+        15,
+        14,
+        28,
+        26
+      ],
+      "status": "verified"
+    },
+    "14,5": {
+      "principles": [
+        3,
+        34,
+        40,
+        29
+      ],
+      "status": "verified"
+    },
+    "14,6": {
+      "principles": [
+        9,
+        40,
+        28
+      ],
+      "status": "verified"
+    },
+    "14,7": {
+      "principles": [
+        10,
+        15,
+        14,
+        7
+      ],
+      "status": "verified"
+    },
+    "14,8": {
+      "principles": [
+        9,
+        14,
+        17,
+        15
+      ],
+      "status": "verified"
+    },
+    "14,9": {
+      "principles": [
+        8,
+        13,
+        26,
+        14
+      ],
+      "status": "verified"
+    },
+    "14,10": {
+      "principles": [
+        10,
+        18,
+        3,
+        14
+      ],
+      "status": "verified"
+    },
+    "14,11": {
+      "principles": [
+        10,
+        3,
+        18,
+        40
+      ],
+      "status": "verified"
+    },
+    "14,12": {
+      "principles": [
+        10,
+        30,
+        35,
+        40
+      ],
+      "status": "verified"
+    },
+    "14,13": {
+      "principles": [
+        13,
+        17,
+        35
+      ],
+      "status": "verified"
+    },
+    "14,14": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "14,15": {
+      "principles": [
+        27,
+        3,
+        26
+      ],
+      "status": "verified"
+    },
+    "14,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "14,17": {
+      "principles": [
+        30,
+        10,
+        40
+      ],
+      "status": "verified"
+    },
+    "14,18": {
+      "principles": [
+        35,
+        19
+      ],
+      "status": "verified"
+    },
+    "14,19": {
+      "principles": [
+        19,
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "14,20": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "14,21": {
+      "principles": [
+        10,
+        26,
+        35,
+        28
+      ],
+      "status": "verified"
+    },
+    "14,22": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "14,23": {
+      "principles": [
+        35,
+        28,
+        31,
+        40
+      ],
+      "status": "verified"
+    },
+    "14,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "14,25": {
+      "principles": [
+        29,
+        3,
+        28,
+        10
+      ],
+      "status": "verified"
+    },
+    "14,26": {
+      "principles": [
+        29,
+        10,
+        27
+      ],
+      "status": "verified"
+    },
+    "14,27": {
+      "principles": [
+        11,
+        3
+      ],
+      "status": "verified"
+    },
+    "14,28": {
+      "principles": [
+        3,
+        27,
+        16
+      ],
+      "status": "verified"
+    },
+    "14,29": {
+      "principles": [
+        3,
+        27
+      ],
+      "status": "verified"
+    },
+    "14,30": {
+      "principles": [
+        18,
+        35,
+        37,
+        1
+      ],
+      "status": "verified"
+    },
+    "14,31": {
+      "principles": [
+        15,
+        35,
+        22,
+        2
+      ],
+      "status": "verified"
+    },
+    "14,32": {
+      "principles": [
+        11,
+        3,
+        10,
+        32
+      ],
+      "status": "verified"
+    },
+    "14,33": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "14,34": {
+      "principles": [
+        27,
+        11,
+        3
+      ],
+      "status": "verified"
+    },
+    "14,35": {
+      "principles": [
+        15,
+        3,
+        32
+      ],
+      "status": "verified"
+    },
+    "14,36": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "14,37": {
+      "principles": [
+        27,
+        3,
+        15,
+        40
+      ],
+      "status": "verified"
+    },
+    "14,38": {
+      "principles": [
+        15
+      ],
+      "status": "verified"
+    },
+    "14,39": {
+      "principles": [
+        29,
+        35,
+        10,
+        14
+      ],
+      "status": "verified"
+    },
+    "15,1": {
+      "principles": [
+        19,
+        5,
+        34,
+        31
+      ],
+      "status": "verified"
+    },
+    "15,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,3": {
+      "principles": [
+        2,
+        19,
+        9
+      ],
+      "status": "verified"
+    },
+    "15,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,5": {
+      "principles": [
+        3,
+        17,
+        19
+      ],
+      "status": "verified"
+    },
+    "15,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,7": {
+      "principles": [
+        10,
+        2,
+        19,
+        30
+      ],
+      "status": "verified"
+    },
+    "15,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,9": {
+      "principles": [
+        3,
+        35,
+        5
+      ],
+      "status": "verified"
+    },
+    "15,10": {
+      "principles": [
+        19,
+        2,
+        16
+      ],
+      "status": "verified"
+    },
+    "15,11": {
+      "principles": [
+        19,
+        3,
+        27
+      ],
+      "status": "verified"
+    },
+    "15,12": {
+      "principles": [
+        14,
+        26,
+        28,
+        25
+      ],
+      "status": "verified"
+    },
+    "15,13": {
+      "principles": [
+        13,
+        3,
+        35
+      ],
+      "status": "verified"
+    },
+    "15,14": {
+      "principles": [
+        27,
+        3,
+        10
+      ],
+      "status": "verified"
+    },
+    "15,15": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "15,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,17": {
+      "principles": [
+        19,
+        35,
+        39
+      ],
+      "status": "verified"
+    },
+    "15,18": {
+      "principles": [
+        2,
+        19,
+        4,
+        35
+      ],
+      "status": "verified"
+    },
+    "15,19": {
+      "principles": [
+        28,
+        6,
+        35,
+        18
+      ],
+      "status": "verified"
+    },
+    "15,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,21": {
+      "principles": [
+        19,
+        10,
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "15,22": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "15,23": {
+      "principles": [
+        28,
+        27,
+        3,
+        18
+      ],
+      "status": "verified"
+    },
+    "15,24": {
+      "principles": [
+        10
+      ],
+      "status": "verified"
+    },
+    "15,25": {
+      "principles": [
+        20,
+        10,
+        28,
+        18
+      ],
+      "status": "verified"
+    },
+    "15,26": {
+      "principles": [
+        3,
+        35,
+        10,
+        40
+      ],
+      "status": "verified"
+    },
+    "15,27": {
+      "principles": [
+        11,
+        2,
+        13
+      ],
+      "status": "verified"
+    },
+    "15,28": {
+      "principles": [
+        3
+      ],
+      "status": "verified"
+    },
+    "15,29": {
+      "principles": [
+        3,
+        27,
+        16,
+        40
+      ],
+      "status": "verified"
+    },
+    "15,30": {
+      "principles": [
+        22,
+        15,
+        33,
+        28
+      ],
+      "status": "verified"
+    },
+    "15,31": {
+      "principles": [
+        21,
+        39,
+        16,
+        22
+      ],
+      "status": "verified"
+    },
+    "15,32": {
+      "principles": [
+        27,
+        1,
+        4
+      ],
+      "status": "verified"
+    },
+    "15,33": {
+      "principles": [
+        12,
+        27
+      ],
+      "status": "verified"
+    },
+    "15,34": {
+      "principles": [
+        29,
+        10,
+        27
+      ],
+      "status": "verified"
+    },
+    "15,35": {
+      "principles": [
+        1,
+        35,
+        13
+      ],
+      "status": "verified"
+    },
+    "15,36": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "15,37": {
+      "principles": [
+        19,
+        29,
+        39,
+        35
+      ],
+      "status": "verified"
+    },
+    "15,38": {
+      "principles": [
+        6,
+        10
+      ],
+      "status": "verified"
+    },
+    "15,39": {
+      "principles": [
+        35,
+        17,
+        14,
+        19
+      ],
+      "status": "verified"
+    },
+    "16,1": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,2": {
+      "principles": [
+        6,
+        27,
+        19,
+        16
+      ],
+      "status": "verified"
+    },
+    "16,3": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,4": {
+      "principles": [
+        1,
+        40,
+        35
+      ],
+      "status": "verified"
+    },
+    "16,5": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,8": {
+      "principles": [
+        35,
+        34,
+        38
+      ],
+      "status": "verified"
+    },
+    "16,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,10": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,11": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,12": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,13": {
+      "principles": [
+        39,
+        3,
+        35,
+        23
+      ],
+      "status": "verified"
+    },
+    "16,14": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,16": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "16,17": {
+      "principles": [
+        19,
+        18,
+        36,
+        40
+      ],
+      "status": "verified"
+    },
+    "16,18": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,21": {
+      "principles": [
+        16
+      ],
+      "status": "verified"
+    },
+    "16,22": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,23": {
+      "principles": [
+        27,
+        16,
+        18,
+        38
+      ],
+      "status": "verified"
+    },
+    "16,24": {
+      "principles": [
+        10
+      ],
+      "status": "verified"
+    },
+    "16,25": {
+      "principles": [
+        28,
+        20,
+        10,
+        16
+      ],
+      "status": "verified"
+    },
+    "16,26": {
+      "principles": [
+        3,
+        35,
+        31
+      ],
+      "status": "verified"
+    },
+    "16,27": {
+      "principles": [
+        34,
+        27,
+        6,
+        40
+      ],
+      "status": "verified"
+    },
+    "16,28": {
+      "principles": [
+        10,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "16,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,30": {
+      "principles": [
+        17,
+        1,
+        40,
+        33
+      ],
+      "status": "verified"
+    },
+    "16,31": {
+      "principles": [
+        22
+      ],
+      "status": "verified"
+    },
+    "16,32": {
+      "principles": [
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "16,33": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "16,34": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "16,35": {
+      "principles": [
+        2
+      ],
+      "status": "verified"
+    },
+    "16,36": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "16,37": {
+      "principles": [
+        25,
+        34,
+        6,
+        35
+      ],
+      "status": "verified"
+    },
+    "16,38": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "16,39": {
+      "principles": [
+        20,
+        10,
+        16,
+        38
+      ],
+      "status": "verified"
+    },
+    "17,1": {
+      "principles": [
+        36,
+        22,
+        6,
+        38
+      ],
+      "status": "verified"
+    },
+    "17,2": {
+      "principles": [
+        22,
+        35,
+        32
+      ],
+      "status": "verified"
+    },
+    "17,3": {
+      "principles": [
+        15,
+        19,
+        9
+      ],
+      "status": "verified"
+    },
+    "17,4": {
+      "principles": [
+        15,
+        19,
+        9
+      ],
+      "status": "verified"
+    },
+    "17,5": {
+      "principles": [
+        3,
+        35,
+        39,
+        18
+      ],
+      "status": "verified"
+    },
+    "17,6": {
+      "principles": [
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "17,7": {
+      "principles": [
+        34,
+        39,
+        40,
+        18
+      ],
+      "status": "verified"
+    },
+    "17,8": {
+      "principles": [
+        35,
+        6,
+        4
+      ],
+      "status": "verified"
+    },
+    "17,9": {
+      "principles": [
+        2,
+        28,
+        36,
+        30
+      ],
+      "status": "verified"
+    },
+    "17,10": {
+      "principles": [
+        35,
+        10,
+        3,
+        21
+      ],
+      "status": "verified"
+    },
+    "17,11": {
+      "principles": [
+        35,
+        39,
+        19,
+        2
+      ],
+      "status": "verified"
+    },
+    "17,12": {
+      "principles": [
+        14,
+        22,
+        19,
+        32
+      ],
+      "status": "verified"
+    },
+    "17,13": {
+      "principles": [
+        1,
+        35,
+        32
+      ],
+      "status": "verified"
+    },
+    "17,14": {
+      "principles": [
+        10,
+        30,
+        22,
+        40
+      ],
+      "status": "verified"
+    },
+    "17,15": {
+      "principles": [
+        19,
+        13,
+        39
+      ],
+      "status": "verified"
+    },
+    "17,16": {
+      "principles": [
+        19,
+        18,
+        36,
+        40
+      ],
+      "status": "verified"
+    },
+    "17,17": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "17,18": {
+      "principles": [
+        32,
+        30,
+        21,
+        16
+      ],
+      "status": "verified"
+    },
+    "17,19": {
+      "principles": [
+        19,
+        15,
+        3,
+        17
+      ],
+      "status": "verified"
+    },
+    "17,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "17,21": {
+      "principles": [
+        2,
+        14,
+        17,
+        25
+      ],
+      "status": "verified"
+    },
+    "17,22": {
+      "principles": [
+        21,
+        17,
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "17,23": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "17,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "17,25": {
+      "principles": [
+        35,
+        28,
+        21,
+        18
+      ],
+      "status": "verified"
+    },
+    "17,26": {
+      "principles": [
+        3,
+        17,
+        30,
+        39
+      ],
+      "status": "verified"
+    },
+    "17,27": {
+      "principles": [
+        19,
+        35,
+        3,
+        10
+      ],
+      "status": "verified"
+    },
+    "17,28": {
+      "principles": [
+        32,
+        19,
+        24
+      ],
+      "status": "verified"
+    },
+    "17,29": {
+      "principles": [
+        24
+      ],
+      "status": "verified"
+    },
+    "17,30": {
+      "principles": [
+        22,
+        33,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "17,31": {
+      "principles": [
+        22,
+        35,
+        2,
+        24
+      ],
+      "status": "verified"
+    },
+    "17,32": {
+      "principles": [
+        26,
+        27
+      ],
+      "status": "verified"
+    },
+    "17,33": {
+      "principles": [
+        26,
+        27
+      ],
+      "status": "verified"
+    },
+    "17,34": {
+      "principles": [
+        4,
+        10,
+        16
+      ],
+      "status": "verified"
+    },
+    "17,35": {
+      "principles": [
+        2,
+        18,
+        27
+      ],
+      "status": "verified"
+    },
+    "17,36": {
+      "principles": [
+        2,
+        17,
+        16
+      ],
+      "status": "verified"
+    },
+    "17,37": {
+      "principles": [
+        3,
+        27,
+        35,
+        31
+      ],
+      "status": "verified"
+    },
+    "17,38": {
+      "principles": [
+        26,
+        2,
+        19,
+        16
+      ],
+      "status": "verified"
+    },
+    "17,39": {
+      "principles": [
+        15,
+        28,
+        35
+      ],
+      "status": "verified"
+    },
+    "18,1": {
+      "principles": [
+        19,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "18,2": {
+      "principles": [
+        2,
+        35,
+        32
+      ],
+      "status": "verified"
+    },
+    "18,3": {
+      "principles": [
+        19,
+        32,
+        16
+      ],
+      "status": "verified"
+    },
+    "18,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "18,5": {
+      "principles": [
+        19,
+        32,
+        26
+      ],
+      "status": "verified"
+    },
+    "18,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "18,7": {
+      "principles": [
+        2,
+        13,
+        10
+      ],
+      "status": "verified"
+    },
+    "18,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "18,9": {
+      "principles": [
+        10,
+        13,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,10": {
+      "principles": [
+        26,
+        19,
+        6
+      ],
+      "status": "verified"
+    },
+    "18,11": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "18,12": {
+      "principles": [
+        32,
+        30
+      ],
+      "status": "verified"
+    },
+    "18,13": {
+      "principles": [
+        32,
+        3,
+        27
+      ],
+      "status": "verified"
+    },
+    "18,14": {
+      "principles": [
+        35,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,15": {
+      "principles": [
+        2,
+        19,
+        6
+      ],
+      "status": "verified"
+    },
+    "18,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "18,17": {
+      "principles": [
+        32,
+        35,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,18": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "18,19": {
+      "principles": [
+        32,
+        1,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,20": {
+      "principles": [
+        32,
+        35,
+        1,
+        15
+      ],
+      "status": "verified"
+    },
+    "18,21": {
+      "principles": [
+        32
+      ],
+      "status": "verified"
+    },
+    "18,22": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "18,23": {
+      "principles": [
+        13,
+        1
+      ],
+      "status": "verified"
+    },
+    "18,24": {
+      "principles": [
+        1,
+        6
+      ],
+      "status": "verified"
+    },
+    "18,25": {
+      "principles": [
+        19,
+        1,
+        26,
+        17
+      ],
+      "status": "verified"
+    },
+    "18,26": {
+      "principles": [
+        1,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,27": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "18,28": {
+      "principles": [
+        11,
+        15,
+        32
+      ],
+      "status": "verified"
+    },
+    "18,29": {
+      "principles": [
+        3,
+        32
+      ],
+      "status": "verified"
+    },
+    "18,30": {
+      "principles": [
+        15,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,31": {
+      "principles": [
+        35,
+        19,
+        32,
+        39
+      ],
+      "status": "verified"
+    },
+    "18,32": {
+      "principles": [
+        19,
+        35,
+        28,
+        26
+      ],
+      "status": "verified"
+    },
+    "18,33": {
+      "principles": [
+        28,
+        26,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,34": {
+      "principles": [
+        15,
+        17,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "18,35": {
+      "principles": [
+        15,
+        1,
+        19
+      ],
+      "status": "verified"
+    },
+    "18,36": {
+      "principles": [
+        6,
+        32,
+        13
+      ],
+      "status": "verified"
+    },
+    "18,37": {
+      "principles": [
+        32,
+        15
+      ],
+      "status": "verified"
+    },
+    "18,38": {
+      "principles": [
+        2,
+        26,
+        10
+      ],
+      "status": "verified"
+    },
+    "18,39": {
+      "principles": [
+        2,
+        25,
+        16
+      ],
+      "status": "verified"
+    },
+    "19,1": {
+      "principles": [
+        12,
+        18,
+        28,
+        31
+      ],
+      "status": "verified"
+    },
+    "19,2": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,3": {
+      "principles": [
+        12,
+        28
+      ],
+      "status": "verified"
+    },
+    "19,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,5": {
+      "principles": [
+        15,
+        19,
+        25
+      ],
+      "status": "verified"
+    },
+    "19,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,7": {
+      "principles": [
+        35,
+        13,
+        18
+      ],
+      "status": "verified"
+    },
+    "19,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,9": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "19,10": {
+      "principles": [
+        16,
+        26,
+        21,
+        2
+      ],
+      "status": "verified"
+    },
+    "19,11": {
+      "principles": [
+        23,
+        14,
+        25
+      ],
+      "status": "verified"
+    },
+    "19,12": {
+      "principles": [
+        12,
+        2,
+        29
+      ],
+      "status": "verified"
+    },
+    "19,13": {
+      "principles": [
+        19,
+        13,
+        17,
+        24
+      ],
+      "status": "verified"
+    },
+    "19,14": {
+      "principles": [
+        5,
+        19,
+        9,
+        35
+      ],
+      "status": "verified"
+    },
+    "19,15": {
+      "principles": [
+        28,
+        35,
+        6,
+        18
+      ],
+      "status": "verified"
+    },
+    "19,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,17": {
+      "principles": [
+        19,
+        24,
+        3,
+        14
+      ],
+      "status": "verified"
+    },
+    "19,18": {
+      "principles": [
+        2,
+        15,
+        19
+      ],
+      "status": "verified"
+    },
+    "19,19": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "19,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,21": {
+      "principles": [
+        6,
+        19,
+        37,
+        18
+      ],
+      "status": "verified"
+    },
+    "19,22": {
+      "principles": [
+        12,
+        22,
+        15,
+        24
+      ],
+      "status": "verified"
+    },
+    "19,23": {
+      "principles": [
+        35,
+        24,
+        18,
+        5
+      ],
+      "status": "verified"
+    },
+    "19,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,25": {
+      "principles": [
+        35,
+        38,
+        19,
+        18
+      ],
+      "status": "verified"
+    },
+    "19,26": {
+      "principles": [
+        34,
+        23,
+        16,
+        18
+      ],
+      "status": "verified"
+    },
+    "19,27": {
+      "principles": [
+        19,
+        21,
+        11,
+        27
+      ],
+      "status": "verified"
+    },
+    "19,28": {
+      "principles": [
+        3,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "19,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "19,30": {
+      "principles": [
+        1,
+        35,
+        6,
+        27
+      ],
+      "status": "verified"
+    },
+    "19,31": {
+      "principles": [
+        2,
+        35,
+        6
+      ],
+      "status": "verified"
+    },
+    "19,32": {
+      "principles": [
+        28,
+        26,
+        30
+      ],
+      "status": "verified"
+    },
+    "19,33": {
+      "principles": [
+        19,
+        35
+      ],
+      "status": "verified"
+    },
+    "19,34": {
+      "principles": [
+        1,
+        15,
+        17,
+        28
+      ],
+      "status": "verified"
+    },
+    "19,35": {
+      "principles": [
+        15,
+        17,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "19,36": {
+      "principles": [
+        2,
+        29,
+        27,
+        28
+      ],
+      "status": "verified"
+    },
+    "19,37": {
+      "principles": [
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "19,38": {
+      "principles": [
+        32,
+        2
+      ],
+      "status": "verified"
+    },
+    "19,39": {
+      "principles": [
+        12,
+        28,
+        35
+      ],
+      "status": "verified"
+    },
+    "20,1": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,2": {
+      "principles": [
+        19,
+        9,
+        6,
+        27
+      ],
+      "status": "verified"
+    },
+    "20,3": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,5": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,10": {
+      "principles": [
+        36,
+        37
+      ],
+      "status": "verified"
+    },
+    "20,11": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,12": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,13": {
+      "principles": [
+        27,
+        4,
+        29,
+        18
+      ],
+      "status": "verified"
+    },
+    "20,14": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "20,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,17": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,18": {
+      "principles": [
+        19,
+        2,
+        35,
+        32
+      ],
+      "status": "verified"
+    },
+    "20,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,20": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "20,21": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,22": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,23": {
+      "principles": [
+        28,
+        27,
+        18,
+        31
+      ],
+      "status": "verified"
+    },
+    "20,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,25": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,26": {
+      "principles": [
+        3,
+        35,
+        31
+      ],
+      "status": "verified"
+    },
+    "20,27": {
+      "principles": [
+        10,
+        36,
+        23
+      ],
+      "status": "verified"
+    },
+    "20,28": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,30": {
+      "principles": [
+        10,
+        2,
+        22,
+        37
+      ],
+      "status": "verified"
+    },
+    "20,31": {
+      "principles": [
+        19,
+        22,
+        18
+      ],
+      "status": "verified"
+    },
+    "20,32": {
+      "principles": [
+        1,
+        4
+      ],
+      "status": "verified"
+    },
+    "20,33": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,34": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,35": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,36": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,37": {
+      "principles": [
+        19,
+        35,
+        16,
+        25
+      ],
+      "status": "verified"
+    },
+    "20,38": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "20,39": {
+      "principles": [
+        1,
+        6
+      ],
+      "status": "verified"
+    },
+    "21,1": {
+      "principles": [
+        8,
+        36,
+        38,
+        31
+      ],
+      "status": "verified"
+    },
+    "21,2": {
+      "principles": [
+        19,
+        26,
+        17,
+        27
+      ],
+      "status": "verified"
+    },
+    "21,3": {
+      "principles": [
+        1,
+        10,
+        35,
+        37
+      ],
+      "status": "verified"
+    },
+    "21,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "21,5": {
+      "principles": [
+        19,
+        38
+      ],
+      "status": "verified"
+    },
+    "21,6": {
+      "principles": [
+        17,
+        32,
+        13,
+        38
+      ],
+      "status": "verified"
+    },
+    "21,7": {
+      "principles": [
+        35,
+        6,
+        38
+      ],
+      "status": "verified"
+    },
+    "21,8": {
+      "principles": [
+        30,
+        6,
+        25
+      ],
+      "status": "verified"
+    },
+    "21,9": {
+      "principles": [
+        15,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "21,10": {
+      "principles": [
+        26,
+        2,
+        36,
+        35
+      ],
+      "status": "verified"
+    },
+    "21,11": {
+      "principles": [
+        22,
+        10,
+        35
+      ],
+      "status": "verified"
+    },
+    "21,12": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "21,13": {
+      "principles": [
+        35,
+        32,
+        15,
+        31
+      ],
+      "status": "verified"
+    },
+    "21,14": {
+      "principles": [
+        26,
+        10,
+        28
+      ],
+      "status": "verified"
+    },
+    "21,15": {
+      "principles": [
+        19,
+        35,
+        10,
+        38
+      ],
+      "status": "verified"
+    },
+    "21,16": {
+      "principles": [
+        16
+      ],
+      "status": "verified"
+    },
+    "21,17": {
+      "principles": [
+        2,
+        14,
+        17,
+        25
+      ],
+      "status": "verified"
+    },
+    "21,18": {
+      "principles": [
+        16,
+        6,
+        19
+      ],
+      "status": "verified"
+    },
+    "21,19": {
+      "principles": [
+        16,
+        6,
+        19,
+        37
+      ],
+      "status": "verified"
+    },
+    "21,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "21,21": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "21,22": {
+      "principles": [
+        10,
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "21,23": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "21,24": {
+      "principles": [
+        10,
+        19
+      ],
+      "status": "verified"
+    },
+    "21,25": {
+      "principles": [
+        35,
+        20,
+        10,
+        6
+      ],
+      "status": "verified"
+    },
+    "21,26": {
+      "principles": [
+        4,
+        34,
+        19
+      ],
+      "status": "verified"
+    },
+    "21,27": {
+      "principles": [
+        19,
+        24,
+        26,
+        31
+      ],
+      "status": "verified"
+    },
+    "21,28": {
+      "principles": [
+        32,
+        15,
+        2
+      ],
+      "status": "verified"
+    },
+    "21,29": {
+      "principles": [
+        32,
+        2
+      ],
+      "status": "verified"
+    },
+    "21,30": {
+      "principles": [
+        19,
+        22,
+        31,
+        2
+      ],
+      "status": "verified"
+    },
+    "21,31": {
+      "principles": [
+        2,
+        35,
+        18
+      ],
+      "status": "verified"
+    },
+    "21,32": {
+      "principles": [
+        26,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "21,33": {
+      "principles": [
+        26,
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "21,34": {
+      "principles": [
+        35,
+        2,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "21,35": {
+      "principles": [
+        19,
+        17,
+        34
+      ],
+      "status": "verified"
+    },
+    "21,36": {
+      "principles": [
+        20,
+        19,
+        30,
+        34
+      ],
+      "status": "verified"
+    },
+    "21,37": {
+      "principles": [
+        19,
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "21,38": {
+      "principles": [
+        28,
+        2,
+        17
+      ],
+      "status": "verified"
+    },
+    "21,39": {
+      "principles": [
+        28,
+        35,
+        34
+      ],
+      "status": "verified"
+    },
+    "22,1": {
+      "principles": [
+        15,
+        6,
+        19,
+        28
+      ],
+      "status": "verified"
+    },
+    "22,2": {
+      "principles": [
+        19,
+        6,
+        18,
+        9
+      ],
+      "status": "verified"
+    },
+    "22,3": {
+      "principles": [
+        7,
+        2,
+        6,
+        13
+      ],
+      "status": "verified"
+    },
+    "22,4": {
+      "principles": [
+        6,
+        38,
+        7
+      ],
+      "status": "verified"
+    },
+    "22,5": {
+      "principles": [
+        15,
+        26,
+        17,
+        30
+      ],
+      "status": "verified"
+    },
+    "22,6": {
+      "principles": [
+        17,
+        7,
+        30,
+        18
+      ],
+      "status": "verified"
+    },
+    "22,7": {
+      "principles": [
+        7,
+        18,
+        23
+      ],
+      "status": "verified"
+    },
+    "22,8": {
+      "principles": [
+        7
+      ],
+      "status": "verified"
+    },
+    "22,9": {
+      "principles": [
+        16,
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "22,10": {
+      "principles": [
+        36,
+        38
+      ],
+      "status": "verified"
+    },
+    "22,11": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,12": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,13": {
+      "principles": [
+        14,
+        2,
+        39,
+        6
+      ],
+      "status": "verified"
+    },
+    "22,14": {
+      "principles": [
+        26
+      ],
+      "status": "verified"
+    },
+    "22,15": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,17": {
+      "principles": [
+        19,
+        38,
+        7
+      ],
+      "status": "verified"
+    },
+    "22,18": {
+      "principles": [
+        1,
+        13,
+        32,
+        15
+      ],
+      "status": "verified"
+    },
+    "22,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,21": {
+      "principles": [
+        3,
+        38
+      ],
+      "status": "verified"
+    },
+    "22,22": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "22,23": {
+      "principles": [
+        35,
+        27,
+        2,
+        37
+      ],
+      "status": "verified"
+    },
+    "22,24": {
+      "principles": [
+        19,
+        10
+      ],
+      "status": "verified"
+    },
+    "22,25": {
+      "principles": [
+        10,
+        18,
+        32,
+        7
+      ],
+      "status": "verified"
+    },
+    "22,26": {
+      "principles": [
+        7,
+        18,
+        25
+      ],
+      "status": "verified"
+    },
+    "22,27": {
+      "principles": [
+        11,
+        10,
+        35
+      ],
+      "status": "verified"
+    },
+    "22,28": {
+      "principles": [
+        32
+      ],
+      "status": "verified"
+    },
+    "22,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,30": {
+      "principles": [
+        21,
+        22,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "22,31": {
+      "principles": [
+        21,
+        35,
+        2,
+        22
+      ],
+      "status": "verified"
+    },
+    "22,32": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,33": {
+      "principles": [
+        35,
+        32,
+        1
+      ],
+      "status": "verified"
+    },
+    "22,34": {
+      "principles": [
+        2,
+        19
+      ],
+      "status": "verified"
+    },
+    "22,35": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "22,36": {
+      "principles": [
+        7,
+        23
+      ],
+      "status": "verified"
+    },
+    "22,37": {
+      "principles": [
+        35,
+        3,
+        15,
+        23
+      ],
+      "status": "verified"
+    },
+    "22,38": {
+      "principles": [
+        2
+      ],
+      "status": "verified"
+    },
+    "22,39": {
+      "principles": [
+        28,
+        10,
+        29,
+        35
+      ],
+      "status": "verified"
+    },
+    "23,1": {
+      "principles": [
+        35,
+        6,
+        23,
+        40
+      ],
+      "status": "verified"
+    },
+    "23,2": {
+      "principles": [
+        35,
+        6,
+        22,
+        32
+      ],
+      "status": "verified"
+    },
+    "23,3": {
+      "principles": [
+        14,
+        29,
+        10,
+        39
+      ],
+      "status": "verified"
+    },
+    "23,4": {
+      "principles": [
+        10,
+        28,
+        24
+      ],
+      "status": "verified"
+    },
+    "23,5": {
+      "principles": [
+        35,
+        2,
+        10,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,6": {
+      "principles": [
+        10,
+        18,
+        39,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,7": {
+      "principles": [
+        1,
+        29,
+        30,
+        36
+      ],
+      "status": "verified"
+    },
+    "23,8": {
+      "principles": [
+        3,
+        39,
+        18,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,9": {
+      "principles": [
+        10,
+        13,
+        28,
+        38
+      ],
+      "status": "verified"
+    },
+    "23,10": {
+      "principles": [
+        14,
+        15,
+        18,
+        40
+      ],
+      "status": "verified"
+    },
+    "23,11": {
+      "principles": [
+        3,
+        36,
+        37,
+        10
+      ],
+      "status": "verified"
+    },
+    "23,12": {
+      "principles": [
+        29,
+        35,
+        3,
+        5
+      ],
+      "status": "verified"
+    },
+    "23,13": {
+      "principles": [
+        2,
+        14,
+        30,
+        40
+      ],
+      "status": "verified"
+    },
+    "23,14": {
+      "principles": [
+        35,
+        28,
+        31,
+        40
+      ],
+      "status": "verified"
+    },
+    "23,15": {
+      "principles": [
+        28,
+        27,
+        3,
+        18
+      ],
+      "status": "verified"
+    },
+    "23,16": {
+      "principles": [
+        27,
+        16,
+        18,
+        38
+      ],
+      "status": "verified"
+    },
+    "23,17": {
+      "principles": [
+        21,
+        36,
+        39,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,18": {
+      "principles": [
+        1,
+        6,
+        13
+      ],
+      "status": "verified"
+    },
+    "23,19": {
+      "principles": [
+        35,
+        18,
+        24,
+        5
+      ],
+      "status": "verified"
+    },
+    "23,20": {
+      "principles": [
+        28,
+        27,
+        12,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,21": {
+      "principles": [
+        28,
+        27,
+        18,
+        38
+      ],
+      "status": "verified"
+    },
+    "23,22": {
+      "principles": [
+        35,
+        27,
+        2,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,23": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "23,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "23,25": {
+      "principles": [
+        15,
+        18,
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "23,26": {
+      "principles": [
+        6,
+        3,
+        10,
+        24
+      ],
+      "status": "verified"
+    },
+    "23,27": {
+      "principles": [
+        10,
+        29,
+        39,
+        35
+      ],
+      "status": "verified"
+    },
+    "23,28": {
+      "principles": [
+        16,
+        34,
+        31,
+        28
+      ],
+      "status": "verified"
+    },
+    "23,29": {
+      "principles": [
+        35,
+        10,
+        24,
+        31
+      ],
+      "status": "verified"
+    },
+    "23,30": {
+      "principles": [
+        33,
+        22,
+        30,
+        40
+      ],
+      "status": "verified"
+    },
+    "23,31": {
+      "principles": [
+        10,
+        1,
+        34,
+        29
+      ],
+      "status": "verified"
+    },
+    "23,32": {
+      "principles": [
+        15,
+        34,
+        33
+      ],
+      "status": "verified"
+    },
+    "23,33": {
+      "principles": [
+        32,
+        28,
+        2,
+        24
+      ],
+      "status": "verified"
+    },
+    "23,34": {
+      "principles": [
+        2,
+        35,
+        34,
+        27
+      ],
+      "status": "verified"
+    },
+    "23,35": {
+      "principles": [
+        15,
+        10,
+        2
+      ],
+      "status": "verified"
+    },
+    "23,36": {
+      "principles": [
+        35,
+        10,
+        28,
+        24
+      ],
+      "status": "verified"
+    },
+    "23,37": {
+      "principles": [
+        35,
+        18,
+        10,
+        13
+      ],
+      "status": "verified"
+    },
+    "23,38": {
+      "principles": [
+        35,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "23,39": {
+      "principles": [
+        28,
+        35,
+        10,
+        23
+      ],
+      "status": "verified"
+    },
+    "24,1": {
+      "principles": [
+        10,
+        24,
+        35
+      ],
+      "status": "verified"
+    },
+    "24,2": {
+      "principles": [
+        10,
+        35,
+        5
+      ],
+      "status": "verified"
+    },
+    "24,3": {
+      "principles": [
+        1,
+        26
+      ],
+      "status": "verified"
+    },
+    "24,4": {
+      "principles": [
+        26
+      ],
+      "status": "verified"
+    },
+    "24,5": {
+      "principles": [
+        30,
+        26
+      ],
+      "status": "verified"
+    },
+    "24,6": {
+      "principles": [
+        30,
+        16
+      ],
+      "status": "verified"
+    },
+    "24,7": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,8": {
+      "principles": [
+        2,
+        22
+      ],
+      "status": "verified"
+    },
+    "24,9": {
+      "principles": [
+        26,
+        32
+      ],
+      "status": "verified"
+    },
+    "24,10": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,11": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,12": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,13": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,14": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,15": {
+      "principles": [
+        10
+      ],
+      "status": "verified"
+    },
+    "24,16": {
+      "principles": [
+        10
+      ],
+      "status": "verified"
+    },
+    "24,17": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,18": {
+      "principles": [
+        19
+      ],
+      "status": "verified"
+    },
+    "24,19": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,21": {
+      "principles": [
+        10,
+        19
+      ],
+      "status": "verified"
+    },
+    "24,22": {
+      "principles": [
+        19,
+        10
+      ],
+      "status": "verified"
+    },
+    "24,23": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,24": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "24,25": {
+      "principles": [
+        24,
+        26,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "24,26": {
+      "principles": [
+        24,
+        28,
+        35
+      ],
+      "status": "verified"
+    },
+    "24,27": {
+      "principles": [
+        10,
+        28,
+        23
+      ],
+      "status": "verified"
+    },
+    "24,28": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,30": {
+      "principles": [
+        22,
+        10,
+        1
+      ],
+      "status": "verified"
+    },
+    "24,31": {
+      "principles": [
+        10,
+        21,
+        22
+      ],
+      "status": "verified"
+    },
+    "24,32": {
+      "principles": [
+        32
+      ],
+      "status": "verified"
+    },
+    "24,33": {
+      "principles": [
+        27,
+        22
+      ],
+      "status": "verified"
+    },
+    "24,34": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,35": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,36": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "24,37": {
+      "principles": [
+        35,
+        33
+      ],
+      "status": "verified"
+    },
+    "24,38": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "24,39": {
+      "principles": [
+        13,
+        23,
+        15
+      ],
+      "status": "verified"
+    },
+    "25,1": {
+      "principles": [
+        10,
+        20,
+        37,
+        35
+      ],
+      "status": "verified"
+    },
+    "25,2": {
+      "principles": [
+        10,
+        20,
+        26,
+        5
+      ],
+      "status": "verified"
+    },
+    "25,3": {
+      "principles": [
+        15,
+        2,
+        29
+      ],
+      "status": "verified"
+    },
+    "25,4": {
+      "principles": [
+        30,
+        24,
+        14,
+        5
+      ],
+      "status": "verified"
+    },
+    "25,5": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "25,6": {
+      "principles": [
+        10,
+        35,
+        17,
+        4
+      ],
+      "status": "verified"
+    },
+    "25,7": {
+      "principles": [
+        2,
+        5,
+        34,
+        10
+      ],
+      "status": "verified"
+    },
+    "25,8": {
+      "principles": [
+        35,
+        16,
+        32,
+        18
+      ],
+      "status": "verified"
+    },
+    "25,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "25,10": {
+      "principles": [
+        10,
+        37,
+        36,
+        5
+      ],
+      "status": "verified"
+    },
+    "25,11": {
+      "principles": [
+        37,
+        36,
+        4
+      ],
+      "status": "verified"
+    },
+    "25,12": {
+      "principles": [
+        4,
+        10,
+        34,
+        17
+      ],
+      "status": "verified"
+    },
+    "25,13": {
+      "principles": [
+        35,
+        3,
+        22,
+        5
+      ],
+      "status": "verified"
+    },
+    "25,14": {
+      "principles": [
+        29,
+        3,
+        28,
+        18
+      ],
+      "status": "verified"
+    },
+    "25,15": {
+      "principles": [
+        20,
+        10,
+        28,
+        18
+      ],
+      "status": "verified"
+    },
+    "25,16": {
+      "principles": [
+        28,
+        20,
+        10,
+        16
+      ],
+      "status": "verified"
+    },
+    "25,17": {
+      "principles": [
+        35,
+        29,
+        21,
+        18
+      ],
+      "status": "verified"
+    },
+    "25,18": {
+      "principles": [
+        1,
+        19,
+        26,
+        17
+      ],
+      "status": "verified"
+    },
+    "25,19": {
+      "principles": [
+        35,
+        38,
+        19,
+        18
+      ],
+      "status": "verified"
+    },
+    "25,20": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "25,21": {
+      "principles": [
+        35,
+        20,
+        10,
+        6
+      ],
+      "status": "verified"
+    },
+    "25,22": {
+      "principles": [
+        10,
+        5,
+        18,
+        32
+      ],
+      "status": "verified"
+    },
+    "25,23": {
+      "principles": [
+        35,
+        18,
+        10,
+        39
+      ],
+      "status": "verified"
+    },
+    "25,24": {
+      "principles": [
+        24,
+        26,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "25,25": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "25,26": {
+      "principles": [
+        35,
+        38,
+        18,
+        16
+      ],
+      "status": "verified"
+    },
+    "25,27": {
+      "principles": [
+        10,
+        30,
+        4
+      ],
+      "status": "verified"
+    },
+    "25,28": {
+      "principles": [
+        24,
+        34,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "25,29": {
+      "principles": [
+        24,
+        26,
+        28,
+        18
+      ],
+      "status": "verified"
+    },
+    "25,30": {
+      "principles": [
+        35,
+        18,
+        34
+      ],
+      "status": "verified"
+    },
+    "25,31": {
+      "principles": [
+        35,
+        22,
+        18,
+        39
+      ],
+      "status": "verified"
+    },
+    "25,32": {
+      "principles": [
+        35,
+        28,
+        34,
+        4
+      ],
+      "status": "verified"
+    },
+    "25,33": {
+      "principles": [
+        4,
+        28,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "25,34": {
+      "principles": [
+        32,
+        1,
+        10
+      ],
+      "status": "verified"
+    },
+    "25,35": {
+      "principles": [
+        35,
+        28
+      ],
+      "status": "verified"
+    },
+    "25,36": {
+      "principles": [
+        6,
+        29
+      ],
+      "status": "verified"
+    },
+    "25,37": {
+      "principles": [
+        18,
+        28,
+        32,
+        10
+      ],
+      "status": "verified"
+    },
+    "25,38": {
+      "principles": [
+        24,
+        28,
+        35,
+        30
+      ],
+      "status": "verified"
+    },
+    "25,39": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "26,1": {
+      "principles": [
+        35,
+        6,
+        18,
+        31
+      ],
+      "status": "verified"
+    },
+    "26,2": {
+      "principles": [
+        27,
+        26,
+        18,
+        35
+      ],
+      "status": "verified"
+    },
+    "26,3": {
+      "principles": [
+        29,
+        14,
+        35,
+        18
+      ],
+      "status": "verified"
+    },
+    "26,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "26,5": {
+      "principles": [
+        15,
+        14,
+        29
+      ],
+      "status": "verified"
+    },
+    "26,6": {
+      "principles": [
+        2,
+        18,
+        40,
+        4
+      ],
+      "status": "verified"
+    },
+    "26,7": {
+      "principles": [
+        15,
+        20,
+        29
+      ],
+      "status": "verified"
+    },
+    "26,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "26,9": {
+      "principles": [
+        35,
+        29,
+        34,
+        28
+      ],
+      "status": "verified"
+    },
+    "26,10": {
+      "principles": [
+        35,
+        14,
+        3
+      ],
+      "status": "verified"
+    },
+    "26,11": {
+      "principles": [
+        10,
+        36,
+        14,
+        3
+      ],
+      "status": "verified"
+    },
+    "26,12": {
+      "principles": [
+        35,
+        14
+      ],
+      "status": "verified"
+    },
+    "26,13": {
+      "principles": [
+        15,
+        2,
+        17,
+        40
+      ],
+      "status": "verified"
+    },
+    "26,14": {
+      "principles": [
+        14,
+        35,
+        34,
+        10
+      ],
+      "status": "verified"
+    },
+    "26,15": {
+      "principles": [
+        3,
+        35,
+        10,
+        40
+      ],
+      "status": "verified"
+    },
+    "26,16": {
+      "principles": [
+        3,
+        35,
+        31
+      ],
+      "status": "verified"
+    },
+    "26,17": {
+      "principles": [
+        3,
+        17,
+        39
+      ],
+      "status": "verified"
+    },
+    "26,18": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "26,19": {
+      "principles": [
+        34,
+        29,
+        16,
+        18
+      ],
+      "status": "verified"
+    },
+    "26,20": {
+      "principles": [
+        3,
+        35,
+        31
+      ],
+      "status": "verified"
+    },
+    "26,21": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "26,22": {
+      "principles": [
+        7,
+        18,
+        25
+      ],
+      "status": "verified"
+    },
+    "26,23": {
+      "principles": [
+        6,
+        3,
+        10,
+        24
+      ],
+      "status": "verified"
+    },
+    "26,24": {
+      "principles": [
+        24,
+        28,
+        35
+      ],
+      "status": "verified"
+    },
+    "26,25": {
+      "principles": [
+        35,
+        38,
+        18,
+        16
+      ],
+      "status": "verified"
+    },
+    "26,26": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "26,27": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "26,28": {
+      "principles": [
+        13,
+        2,
+        28
+      ],
+      "status": "verified"
+    },
+    "26,29": {
+      "principles": [
+        33,
+        30
+      ],
+      "status": "verified"
+    },
+    "26,30": {
+      "principles": [
+        35,
+        33,
+        29,
+        31
+      ],
+      "status": "verified"
+    },
+    "26,31": {
+      "principles": [
+        3,
+        35,
+        40,
+        39
+      ],
+      "status": "verified"
+    },
+    "26,32": {
+      "principles": [
+        29,
+        1,
+        35,
+        27
+      ],
+      "status": "verified"
+    },
+    "26,33": {
+      "principles": [
+        35,
+        29,
+        25,
+        10
+      ],
+      "status": "verified"
+    },
+    "26,34": {
+      "principles": [
+        2,
+        32,
+        10,
+        25
+      ],
+      "status": "verified"
+    },
+    "26,35": {
+      "principles": [
+        15,
+        3,
+        29
+      ],
+      "status": "verified"
+    },
+    "26,36": {
+      "principles": [
+        3,
+        13,
+        27,
+        10
+      ],
+      "status": "verified"
+    },
+    "26,37": {
+      "principles": [
+        3,
+        27,
+        29,
+        18
+      ],
+      "status": "verified"
+    },
+    "26,38": {
+      "principles": [
+        8,
+        35
+      ],
+      "status": "verified"
+    },
+    "26,39": {
+      "principles": [
+        13,
+        29,
+        3,
+        27
+      ],
+      "status": "verified"
+    },
+    "27,1": {
+      "principles": [
+        3,
+        8,
+        10,
+        40
+      ],
+      "status": "verified"
+    },
+    "27,2": {
+      "principles": [
+        3,
+        10,
+        8,
+        28
+      ],
+      "status": "verified"
+    },
+    "27,3": {
+      "principles": [
+        15,
+        9,
+        14,
+        4
+      ],
+      "status": "verified"
+    },
+    "27,4": {
+      "principles": [
+        15,
+        29,
+        28,
+        11
+      ],
+      "status": "verified"
+    },
+    "27,5": {
+      "principles": [
+        17,
+        10,
+        14,
+        16
+      ],
+      "status": "verified"
+    },
+    "27,6": {
+      "principles": [
+        32,
+        35,
+        40,
+        4
+      ],
+      "status": "verified"
+    },
+    "27,7": {
+      "principles": [
+        3,
+        10,
+        14,
+        24
+      ],
+      "status": "verified"
+    },
+    "27,8": {
+      "principles": [
+        2,
+        35,
+        24
+      ],
+      "status": "verified"
+    },
+    "27,9": {
+      "principles": [
+        21,
+        35,
+        11,
+        28
+      ],
+      "status": "verified"
+    },
+    "27,10": {
+      "principles": [
+        8,
+        28,
+        10,
+        3
+      ],
+      "status": "verified"
+    },
+    "27,11": {
+      "principles": [
+        10,
+        24,
+        35,
+        19
+      ],
+      "status": "verified"
+    },
+    "27,12": {
+      "principles": [
+        35,
+        1,
+        16,
+        11
+      ],
+      "status": "verified"
+    },
+    "27,13": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "27,14": {
+      "principles": [
+        11,
+        28
+      ],
+      "status": "verified"
+    },
+    "27,15": {
+      "principles": [
+        2,
+        35,
+        3,
+        25
+      ],
+      "status": "verified"
+    },
+    "27,16": {
+      "principles": [
+        34,
+        27,
+        6,
+        40
+      ],
+      "status": "verified"
+    },
+    "27,17": {
+      "principles": [
+        3,
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "27,18": {
+      "principles": [
+        11,
+        32,
+        13
+      ],
+      "status": "verified"
+    },
+    "27,19": {
+      "principles": [
+        21,
+        11,
+        27,
+        19
+      ],
+      "status": "verified"
+    },
+    "27,20": {
+      "principles": [
+        36,
+        23
+      ],
+      "status": "verified"
+    },
+    "27,21": {
+      "principles": [
+        21,
+        11,
+        26,
+        31
+      ],
+      "status": "verified"
+    },
+    "27,22": {
+      "principles": [
+        10,
+        11,
+        35
+      ],
+      "status": "verified"
+    },
+    "27,23": {
+      "principles": [
+        10,
+        35,
+        29,
+        39
+      ],
+      "status": "verified"
+    },
+    "27,24": {
+      "principles": [
+        10,
+        28
+      ],
+      "status": "verified"
+    },
+    "27,25": {
+      "principles": [
+        10,
+        30,
+        4
+      ],
+      "status": "verified"
+    },
+    "27,26": {
+      "principles": [
+        21,
+        28,
+        40,
+        3
+      ],
+      "status": "verified"
+    },
+    "27,27": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "27,28": {
+      "principles": [
+        32,
+        3,
+        11,
+        23
+      ],
+      "status": "verified"
+    },
+    "27,29": {
+      "principles": [
+        11,
+        32,
+        1
+      ],
+      "status": "verified"
+    },
+    "27,30": {
+      "principles": [
+        27,
+        35,
+        2,
+        40
+      ],
+      "status": "verified"
+    },
+    "27,31": {
+      "principles": [
+        35,
+        2,
+        40,
+        26
+      ],
+      "status": "verified"
+    },
+    "27,32": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "27,33": {
+      "principles": [
+        27,
+        17,
+        40
+      ],
+      "status": "verified"
+    },
+    "27,34": {
+      "principles": [
+        1,
+        11
+      ],
+      "status": "verified"
+    },
+    "27,35": {
+      "principles": [
+        13,
+        35,
+        8,
+        24
+      ],
+      "status": "verified"
+    },
+    "27,36": {
+      "principles": [
+        13,
+        35,
+        1
+      ],
+      "status": "verified"
+    },
+    "27,37": {
+      "principles": [
+        27,
+        40,
+        28
+      ],
+      "status": "verified"
+    },
+    "27,38": {
+      "principles": [
+        11,
+        13,
+        27
+      ],
+      "status": "verified"
+    },
+    "27,39": {
+      "principles": [
+        1,
+        35,
+        29,
+        38
+      ],
+      "status": "verified"
+    },
+    "28,1": {
+      "principles": [
+        32,
+        35,
+        26,
+        28
+      ],
+      "status": "verified"
+    },
+    "28,2": {
+      "principles": [
+        28,
+        35,
+        25,
+        26
+      ],
+      "status": "verified"
+    },
+    "28,3": {
+      "principles": [
+        28,
+        26,
+        5,
+        16
+      ],
+      "status": "verified"
+    },
+    "28,4": {
+      "principles": [
+        32,
+        28,
+        3,
+        16
+      ],
+      "status": "verified"
+    },
+    "28,5": {
+      "principles": [
+        26,
+        28,
+        32,
+        3
+      ],
+      "status": "verified"
+    },
+    "28,6": {
+      "principles": [
+        26,
+        28,
+        32,
+        3
+      ],
+      "status": "verified"
+    },
+    "28,7": {
+      "principles": [
+        32,
+        13,
+        6
+      ],
+      "status": "verified"
+    },
+    "28,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "28,9": {
+      "principles": [
+        28,
+        13,
+        32,
+        24
+      ],
+      "status": "verified"
+    },
+    "28,10": {
+      "principles": [
+        32,
+        2
+      ],
+      "status": "verified"
+    },
+    "28,11": {
+      "principles": [
+        6,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,12": {
+      "principles": [
+        6,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,13": {
+      "principles": [
+        32,
+        35,
+        13
+      ],
+      "status": "verified"
+    },
+    "28,14": {
+      "principles": [
+        28,
+        6,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,15": {
+      "principles": [
+        28,
+        6,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,16": {
+      "principles": [
+        10,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "28,17": {
+      "principles": [
+        6,
+        19,
+        28,
+        24
+      ],
+      "status": "verified"
+    },
+    "28,18": {
+      "principles": [
+        6,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,19": {
+      "principles": [
+        3,
+        6,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "28,21": {
+      "principles": [
+        3,
+        6,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,22": {
+      "principles": [
+        26,
+        32,
+        27
+      ],
+      "status": "verified"
+    },
+    "28,23": {
+      "principles": [
+        10,
+        16,
+        31,
+        28
+      ],
+      "status": "verified"
+    },
+    "28,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "28,25": {
+      "principles": [
+        24,
+        34,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,26": {
+      "principles": [
+        2,
+        6,
+        32
+      ],
+      "status": "verified"
+    },
+    "28,27": {
+      "principles": [
+        5,
+        11,
+        1,
+        23
+      ],
+      "status": "verified"
+    },
+    "28,28": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "28,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "28,30": {
+      "principles": [
+        28,
+        24,
+        22,
+        26
+      ],
+      "status": "verified"
+    },
+    "28,31": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "28,32": {
+      "principles": [
+        6,
+        35,
+        25,
+        18
+      ],
+      "status": "verified"
+    },
+    "28,33": {
+      "principles": [
+        1,
+        13,
+        17,
+        34
+      ],
+      "status": "verified"
+    },
+    "28,34": {
+      "principles": [
+        1,
+        32,
+        13,
+        11
+      ],
+      "status": "verified"
+    },
+    "28,35": {
+      "principles": [
+        13,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "28,36": {
+      "principles": [
+        27,
+        35,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "28,37": {
+      "principles": [
+        26,
+        24,
+        32,
+        28
+      ],
+      "status": "verified"
+    },
+    "28,38": {
+      "principles": [
+        28,
+        2,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "28,39": {
+      "principles": [
+        10,
+        34,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "29,1": {
+      "principles": [
+        28,
+        32,
+        13,
+        18
+      ],
+      "status": "verified"
+    },
+    "29,2": {
+      "principles": [
+        28,
+        35,
+        27,
+        9
+      ],
+      "status": "verified"
+    },
+    "29,3": {
+      "principles": [
+        10,
+        28,
+        29,
+        37
+      ],
+      "status": "verified"
+    },
+    "29,4": {
+      "principles": [
+        2,
+        32,
+        10
+      ],
+      "status": "verified"
+    },
+    "29,5": {
+      "principles": [
+        28,
+        33,
+        29,
+        32
+      ],
+      "status": "verified"
+    },
+    "29,6": {
+      "principles": [
+        2,
+        29,
+        18,
+        36
+      ],
+      "status": "verified"
+    },
+    "29,7": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "29,8": {
+      "principles": [
+        25,
+        10,
+        35
+      ],
+      "status": "verified"
+    },
+    "29,9": {
+      "principles": [
+        10,
+        28,
+        32
+      ],
+      "status": "verified"
+    },
+    "29,10": {
+      "principles": [
+        28,
+        19,
+        34,
+        36
+      ],
+      "status": "verified"
+    },
+    "29,11": {
+      "principles": [
+        3,
+        35
+      ],
+      "status": "verified"
+    },
+    "29,12": {
+      "principles": [
+        32,
+        30,
+        40
+      ],
+      "status": "verified"
+    },
+    "29,13": {
+      "principles": [
+        30,
+        18
+      ],
+      "status": "verified"
+    },
+    "29,14": {
+      "principles": [
+        3,
+        27
+      ],
+      "status": "verified"
+    },
+    "29,15": {
+      "principles": [
+        3,
+        27,
+        40
+      ],
+      "status": "verified"
+    },
+    "29,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,17": {
+      "principles": [
+        19,
+        26
+      ],
+      "status": "verified"
+    },
+    "29,18": {
+      "principles": [
+        3,
+        32
+      ],
+      "status": "verified"
+    },
+    "29,19": {
+      "principles": [
+        32,
+        2
+      ],
+      "status": "verified"
+    },
+    "29,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,21": {
+      "principles": [
+        32,
+        2
+      ],
+      "status": "verified"
+    },
+    "29,22": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "29,23": {
+      "principles": [
+        35,
+        31,
+        10,
+        24
+      ],
+      "status": "verified"
+    },
+    "29,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,25": {
+      "principles": [
+        32,
+        26,
+        28,
+        18
+      ],
+      "status": "verified"
+    },
+    "29,26": {
+      "principles": [
+        32,
+        30
+      ],
+      "status": "verified"
+    },
+    "29,27": {
+      "principles": [
+        11,
+        32,
+        1
+      ],
+      "status": "verified"
+    },
+    "29,28": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,29": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "29,30": {
+      "principles": [
+        26,
+        28,
+        10,
+        36
+      ],
+      "status": "verified"
+    },
+    "29,31": {
+      "principles": [
+        4,
+        17,
+        34,
+        26
+      ],
+      "status": "verified"
+    },
+    "29,32": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,33": {
+      "principles": [
+        1,
+        32,
+        35,
+        23
+      ],
+      "status": "verified"
+    },
+    "29,34": {
+      "principles": [
+        25,
+        10
+      ],
+      "status": "verified"
+    },
+    "29,35": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,36": {
+      "principles": [
+        26,
+        2,
+        18
+      ],
+      "status": "verified"
+    },
+    "29,37": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "29,38": {
+      "principles": [
+        26,
+        28,
+        18,
+        23
+      ],
+      "status": "verified"
+    },
+    "29,39": {
+      "principles": [
+        10,
+        18,
+        32,
+        39
+      ],
+      "status": "verified"
+    },
+    "30,1": {
+      "principles": [
+        22,
+        21,
+        27,
+        39
+      ],
+      "status": "verified"
+    },
+    "30,2": {
+      "principles": [
+        2,
+        22,
+        13,
+        24
+      ],
+      "status": "verified"
+    },
+    "30,3": {
+      "principles": [
+        17,
+        1,
+        39,
+        4
+      ],
+      "status": "verified"
+    },
+    "30,4": {
+      "principles": [
+        1,
+        18
+      ],
+      "status": "verified"
+    },
+    "30,5": {
+      "principles": [
+        22,
+        1,
+        33,
+        28
+      ],
+      "status": "verified"
+    },
+    "30,6": {
+      "principles": [
+        27,
+        2,
+        39,
+        35
+      ],
+      "status": "verified"
+    },
+    "30,7": {
+      "principles": [
+        22,
+        23,
+        37,
+        35
+      ],
+      "status": "verified"
+    },
+    "30,8": {
+      "principles": [
+        34,
+        39,
+        19,
+        27
+      ],
+      "status": "verified"
+    },
+    "30,9": {
+      "principles": [
+        21,
+        22,
+        35,
+        28
+      ],
+      "status": "verified"
+    },
+    "30,10": {
+      "principles": [
+        13,
+        35,
+        39,
+        18
+      ],
+      "status": "verified"
+    },
+    "30,11": {
+      "principles": [
+        22,
+        2,
+        37
+      ],
+      "status": "verified"
+    },
+    "30,12": {
+      "principles": [
+        22,
+        1,
+        3,
+        35
+      ],
+      "status": "verified"
+    },
+    "30,13": {
+      "principles": [
+        35,
+        24,
+        30,
+        18
+      ],
+      "status": "verified"
+    },
+    "30,14": {
+      "principles": [
+        18,
+        35,
+        37,
+        1
+      ],
+      "status": "verified"
+    },
+    "30,15": {
+      "principles": [
+        22,
+        15,
+        33,
+        28
+      ],
+      "status": "verified"
+    },
+    "30,16": {
+      "principles": [
+        17,
+        1,
+        40,
+        33
+      ],
+      "status": "verified"
+    },
+    "30,17": {
+      "principles": [
+        22,
+        33,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "30,18": {
+      "principles": [
+        1,
+        19,
+        32,
+        13
+      ],
+      "status": "verified"
+    },
+    "30,19": {
+      "principles": [
+        1,
+        24,
+        6,
+        27
+      ],
+      "status": "verified"
+    },
+    "30,20": {
+      "principles": [
+        10,
+        2,
+        22,
+        37
+      ],
+      "status": "verified"
+    },
+    "30,21": {
+      "principles": [
+        19,
+        22,
+        31,
+        2
+      ],
+      "status": "verified"
+    },
+    "30,22": {
+      "principles": [
+        21,
+        22,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "30,23": {
+      "principles": [
+        33,
+        22,
+        19,
+        40
+      ],
+      "status": "verified"
+    },
+    "30,24": {
+      "principles": [
+        22,
+        10,
+        2
+      ],
+      "status": "verified"
+    },
+    "30,25": {
+      "principles": [
+        35,
+        18,
+        34
+      ],
+      "status": "verified"
+    },
+    "30,26": {
+      "principles": [
+        35,
+        33,
+        29,
+        31
+      ],
+      "status": "verified"
+    },
+    "30,27": {
+      "principles": [
+        27,
+        24,
+        2,
+        40
+      ],
+      "status": "verified"
+    },
+    "30,28": {
+      "principles": [
+        28,
+        33,
+        23,
+        26
+      ],
+      "status": "verified"
+    },
+    "30,29": {
+      "principles": [
+        26,
+        28,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "30,30": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "30,31": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "30,32": {
+      "principles": [
+        24,
+        35,
+        2
+      ],
+      "status": "verified"
+    },
+    "30,33": {
+      "principles": [
+        2,
+        25,
+        28,
+        39
+      ],
+      "status": "verified"
+    },
+    "30,34": {
+      "principles": [
+        35,
+        10,
+        2
+      ],
+      "status": "verified"
+    },
+    "30,35": {
+      "principles": [
+        35,
+        11,
+        22,
+        31
+      ],
+      "status": "verified"
+    },
+    "30,36": {
+      "principles": [
+        22,
+        19,
+        29,
+        40
+      ],
+      "status": "verified"
+    },
+    "30,37": {
+      "principles": [
+        22,
+        19,
+        29,
+        40
+      ],
+      "status": "verified"
+    },
+    "30,38": {
+      "principles": [
+        33,
+        3,
+        34
+      ],
+      "status": "verified"
+    },
+    "30,39": {
+      "principles": [
+        22,
+        35,
+        13,
+        24
+      ],
+      "status": "verified"
+    },
+    "31,1": {
+      "principles": [
+        19,
+        22,
+        15,
+        39
+      ],
+      "status": "verified"
+    },
+    "31,2": {
+      "principles": [
+        35,
+        22,
+        1,
+        39
+      ],
+      "status": "verified"
+    },
+    "31,3": {
+      "principles": [
+        17,
+        15,
+        16,
+        22
+      ],
+      "status": "verified"
+    },
+    "31,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "31,5": {
+      "principles": [
+        17,
+        2,
+        18,
+        39
+      ],
+      "status": "verified"
+    },
+    "31,6": {
+      "principles": [
+        22,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "31,7": {
+      "principles": [
+        17,
+        2,
+        40
+      ],
+      "status": "verified"
+    },
+    "31,8": {
+      "principles": [
+        30,
+        18,
+        35,
+        4
+      ],
+      "status": "verified"
+    },
+    "31,9": {
+      "principles": [
+        35,
+        28,
+        3,
+        23
+      ],
+      "status": "verified"
+    },
+    "31,10": {
+      "principles": [
+        35,
+        28,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "31,11": {
+      "principles": [
+        2,
+        33,
+        27,
+        18
+      ],
+      "status": "verified"
+    },
+    "31,12": {
+      "principles": [
+        35,
+        1
+      ],
+      "status": "verified"
+    },
+    "31,13": {
+      "principles": [
+        35,
+        40,
+        27,
+        39
+      ],
+      "status": "verified"
+    },
+    "31,14": {
+      "principles": [
+        15,
+        35,
+        22,
+        2
+      ],
+      "status": "verified"
+    },
+    "31,15": {
+      "principles": [
+        15,
+        22,
+        33,
+        31
+      ],
+      "status": "verified"
+    },
+    "31,16": {
+      "principles": [
+        21,
+        39,
+        16,
+        22
+      ],
+      "status": "verified"
+    },
+    "31,17": {
+      "principles": [
+        22,
+        35,
+        2,
+        24
+      ],
+      "status": "verified"
+    },
+    "31,18": {
+      "principles": [
+        19,
+        24,
+        39,
+        32
+      ],
+      "status": "verified"
+    },
+    "31,19": {
+      "principles": [
+        2,
+        35,
+        6
+      ],
+      "status": "verified"
+    },
+    "31,20": {
+      "principles": [
+        19,
+        22,
+        18
+      ],
+      "status": "verified"
+    },
+    "31,21": {
+      "principles": [
+        2,
+        35,
+        18
+      ],
+      "status": "verified"
+    },
+    "31,22": {
+      "principles": [
+        21,
+        35,
+        2,
+        22
+      ],
+      "status": "verified"
+    },
+    "31,23": {
+      "principles": [
+        10,
+        1,
+        34
+      ],
+      "status": "verified"
+    },
+    "31,24": {
+      "principles": [
+        10,
+        21,
+        29
+      ],
+      "status": "verified"
+    },
+    "31,25": {
+      "principles": [
+        1,
+        22
+      ],
+      "status": "verified"
+    },
+    "31,26": {
+      "principles": [
+        3,
+        24,
+        39,
+        1
+      ],
+      "status": "verified"
+    },
+    "31,27": {
+      "principles": [
+        24,
+        2,
+        40,
+        39
+      ],
+      "status": "verified"
+    },
+    "31,28": {
+      "principles": [
+        3,
+        33,
+        26
+      ],
+      "status": "verified"
+    },
+    "31,29": {
+      "principles": [
+        4,
+        17,
+        34,
+        26
+      ],
+      "status": "verified"
+    },
+    "31,30": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "31,31": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "31,32": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "31,33": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "31,34": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "31,35": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "31,36": {
+      "principles": [
+        19,
+        1,
+        31
+      ],
+      "status": "verified"
+    },
+    "31,37": {
+      "principles": [
+        2,
+        21,
+        27,
+        1
+      ],
+      "status": "verified"
+    },
+    "31,38": {
+      "principles": [
+        2
+      ],
+      "status": "verified"
+    },
+    "31,39": {
+      "principles": [
+        22,
+        35,
+        18,
+        39
+      ],
+      "status": "verified"
+    },
+    "32,1": {
+      "principles": [
+        28,
+        29,
+        15,
+        16
+      ],
+      "status": "verified"
+    },
+    "32,2": {
+      "principles": [
+        1,
+        27,
+        36,
+        13
+      ],
+      "status": "verified"
+    },
+    "32,3": {
+      "principles": [
+        1,
+        29,
+        13,
+        17
+      ],
+      "status": "verified"
+    },
+    "32,4": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "32,5": {
+      "principles": [
+        13,
+        1,
+        26,
+        12
+      ],
+      "status": "verified"
+    },
+    "32,6": {
+      "principles": [
+        16,
+        40
+      ],
+      "status": "verified"
+    },
+    "32,7": {
+      "principles": [
+        13,
+        29,
+        1,
+        40
+      ],
+      "status": "verified"
+    },
+    "32,8": {
+      "principles": [
+        35
+      ],
+      "status": "verified"
+    },
+    "32,9": {
+      "principles": [
+        35,
+        13,
+        8,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,10": {
+      "principles": [
+        35,
+        12
+      ],
+      "status": "verified"
+    },
+    "32,11": {
+      "principles": [
+        35,
+        19,
+        1,
+        37
+      ],
+      "status": "verified"
+    },
+    "32,12": {
+      "principles": [
+        1,
+        28,
+        13,
+        27
+      ],
+      "status": "verified"
+    },
+    "32,13": {
+      "principles": [
+        11,
+        13,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,14": {
+      "principles": [
+        1,
+        3,
+        10,
+        32
+      ],
+      "status": "verified"
+    },
+    "32,15": {
+      "principles": [
+        27,
+        1,
+        4
+      ],
+      "status": "verified"
+    },
+    "32,16": {
+      "principles": [
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "32,17": {
+      "principles": [
+        27,
+        26,
+        18
+      ],
+      "status": "verified"
+    },
+    "32,18": {
+      "principles": [
+        28,
+        24,
+        27,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,19": {
+      "principles": [
+        28,
+        26,
+        27,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,20": {
+      "principles": [
+        1,
+        4
+      ],
+      "status": "verified"
+    },
+    "32,21": {
+      "principles": [
+        27,
+        1,
+        12,
+        24
+      ],
+      "status": "verified"
+    },
+    "32,22": {
+      "principles": [
+        19,
+        35
+      ],
+      "status": "verified"
+    },
+    "32,23": {
+      "principles": [
+        15,
+        34,
+        33
+      ],
+      "status": "verified"
+    },
+    "32,24": {
+      "principles": [
+        32,
+        24,
+        18,
+        16
+      ],
+      "status": "verified"
+    },
+    "32,25": {
+      "principles": [
+        35,
+        28,
+        34,
+        4
+      ],
+      "status": "verified"
+    },
+    "32,26": {
+      "principles": [
+        35,
+        23,
+        1,
+        24
+      ],
+      "status": "verified"
+    },
+    "32,27": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "32,28": {
+      "principles": [
+        1,
+        35,
+        12,
+        18
+      ],
+      "status": "verified"
+    },
+    "32,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "32,30": {
+      "principles": [
+        24,
+        2
+      ],
+      "status": "verified"
+    },
+    "32,31": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "32,32": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "32,33": {
+      "principles": [
+        2,
+        5,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "32,34": {
+      "principles": [
+        35,
+        1,
+        11,
+        9
+      ],
+      "status": "verified"
+    },
+    "32,35": {
+      "principles": [
+        2,
+        13,
+        15
+      ],
+      "status": "verified"
+    },
+    "32,36": {
+      "principles": [
+        27,
+        26,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,37": {
+      "principles": [
+        6,
+        28,
+        11,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,38": {
+      "principles": [
+        8,
+        28,
+        1
+      ],
+      "status": "verified"
+    },
+    "32,39": {
+      "principles": [
+        35,
+        1,
+        10,
+        28
+      ],
+      "status": "verified"
+    },
+    "33,1": {
+      "principles": [
+        25,
+        2,
+        13,
+        15
+      ],
+      "status": "verified"
+    },
+    "33,2": {
+      "principles": [
+        6,
+        13,
+        1,
+        25
+      ],
+      "status": "verified"
+    },
+    "33,3": {
+      "principles": [
+        1,
+        17,
+        13,
+        12
+      ],
+      "status": "verified"
+    },
+    "33,4": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "33,5": {
+      "principles": [
+        1,
+        17,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "33,6": {
+      "principles": [
+        18,
+        16,
+        15,
+        39
+      ],
+      "status": "verified"
+    },
+    "33,7": {
+      "principles": [
+        1,
+        16,
+        35,
+        15
+      ],
+      "status": "verified"
+    },
+    "33,8": {
+      "principles": [
+        4,
+        18,
+        39,
+        31
+      ],
+      "status": "verified"
+    },
+    "33,9": {
+      "principles": [
+        18,
+        13,
+        34
+      ],
+      "status": "verified"
+    },
+    "33,10": {
+      "principles": [
+        28,
+        13,
+        35
+      ],
+      "status": "verified"
+    },
+    "33,11": {
+      "principles": [
+        2,
+        32,
+        12
+      ],
+      "status": "verified"
+    },
+    "33,12": {
+      "principles": [
+        15,
+        34,
+        29,
+        28
+      ],
+      "status": "verified"
+    },
+    "33,13": {
+      "principles": [
+        32,
+        35,
+        30
+      ],
+      "status": "verified"
+    },
+    "33,14": {
+      "principles": [
+        32,
+        40,
+        3,
+        28
+      ],
+      "status": "verified"
+    },
+    "33,15": {
+      "principles": [
+        29,
+        3,
+        8,
+        25
+      ],
+      "status": "verified"
+    },
+    "33,16": {
+      "principles": [
+        1,
+        16,
+        25
+      ],
+      "status": "verified"
+    },
+    "33,17": {
+      "principles": [
+        26,
+        27,
+        13
+      ],
+      "status": "verified"
+    },
+    "33,18": {
+      "principles": [
+        13,
+        17,
+        1,
+        24
+      ],
+      "status": "verified"
+    },
+    "33,19": {
+      "principles": [
+        1,
+        13,
+        24
+      ],
+      "status": "verified"
+    },
+    "33,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "33,21": {
+      "principles": [
+        35,
+        34,
+        2,
+        10
+      ],
+      "status": "verified"
+    },
+    "33,22": {
+      "principles": [
+        2,
+        19,
+        13
+      ],
+      "status": "verified"
+    },
+    "33,23": {
+      "principles": [
+        28,
+        32,
+        2,
+        24
+      ],
+      "status": "verified"
+    },
+    "33,24": {
+      "principles": [
+        4,
+        10,
+        27,
+        22
+      ],
+      "status": "verified"
+    },
+    "33,25": {
+      "principles": [
+        4,
+        28,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "33,26": {
+      "principles": [
+        12,
+        35
+      ],
+      "status": "verified"
+    },
+    "33,27": {
+      "principles": [
+        17,
+        27,
+        8,
+        40
+      ],
+      "status": "verified"
+    },
+    "33,28": {
+      "principles": [
+        25,
+        13,
+        2,
+        34
+      ],
+      "status": "verified"
+    },
+    "33,29": {
+      "principles": [
+        1,
+        32,
+        35,
+        23
+      ],
+      "status": "verified"
+    },
+    "33,30": {
+      "principles": [
+        2,
+        25,
+        28,
+        39
+      ],
+      "status": "verified"
+    },
+    "33,31": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "33,32": {
+      "principles": [
+        2,
+        5,
+        12
+      ],
+      "status": "verified"
+    },
+    "33,33": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "33,34": {
+      "principles": [
+        12,
+        26,
+        1,
+        32
+      ],
+      "status": "verified"
+    },
+    "33,35": {
+      "principles": [
+        15,
+        34,
+        1,
+        16
+      ],
+      "status": "verified"
+    },
+    "33,36": {
+      "principles": [
+        32,
+        26,
+        12,
+        17
+      ],
+      "status": "verified"
+    },
+    "33,37": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "33,38": {
+      "principles": [
+        1,
+        34,
+        12,
+        3
+      ],
+      "status": "verified"
+    },
+    "33,39": {
+      "principles": [
+        15,
+        1,
+        28
+      ],
+      "status": "verified"
+    },
+    "34,1": {
+      "principles": [
+        2,
+        27,
+        35,
+        11
+      ],
+      "status": "verified"
+    },
+    "34,2": {
+      "principles": [
+        2,
+        27,
+        35,
+        11
+      ],
+      "status": "verified"
+    },
+    "34,3": {
+      "principles": [
+        1,
+        28,
+        10,
+        25
+      ],
+      "status": "verified"
+    },
+    "34,4": {
+      "principles": [
+        3,
+        18,
+        31
+      ],
+      "status": "verified"
+    },
+    "34,5": {
+      "principles": [
+        15,
+        13,
+        32
+      ],
+      "status": "verified"
+    },
+    "34,6": {
+      "principles": [
+        16,
+        25
+      ],
+      "status": "verified"
+    },
+    "34,7": {
+      "principles": [
+        25,
+        2,
+        35,
+        11
+      ],
+      "status": "verified"
+    },
+    "34,8": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "34,9": {
+      "principles": [
+        34,
+        9
+      ],
+      "status": "verified"
+    },
+    "34,10": {
+      "principles": [
+        1,
+        11,
+        10
+      ],
+      "status": "verified"
+    },
+    "34,11": {
+      "principles": [
+        13
+      ],
+      "status": "verified"
+    },
+    "34,12": {
+      "principles": [
+        1,
+        13,
+        2,
+        4
+      ],
+      "status": "verified"
+    },
+    "34,13": {
+      "principles": [
+        2,
+        35
+      ],
+      "status": "verified"
+    },
+    "34,14": {
+      "principles": [
+        11,
+        1,
+        2,
+        9
+      ],
+      "status": "verified"
+    },
+    "34,15": {
+      "principles": [
+        11,
+        29,
+        28,
+        27
+      ],
+      "status": "verified"
+    },
+    "34,16": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "34,17": {
+      "principles": [
+        4,
+        10
+      ],
+      "status": "verified"
+    },
+    "34,18": {
+      "principles": [
+        15,
+        1,
+        13
+      ],
+      "status": "verified"
+    },
+    "34,19": {
+      "principles": [
+        15,
+        1,
+        28,
+        16
+      ],
+      "status": "verified"
+    },
+    "34,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "34,21": {
+      "principles": [
+        15,
+        10,
+        32,
+        2
+      ],
+      "status": "verified"
+    },
+    "34,22": {
+      "principles": [
+        15,
+        1,
+        32,
+        19
+      ],
+      "status": "verified"
+    },
+    "34,23": {
+      "principles": [
+        2,
+        35,
+        34,
+        27
+      ],
+      "status": "verified"
+    },
+    "34,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "34,25": {
+      "principles": [
+        32,
+        1,
+        10,
+        25
+      ],
+      "status": "verified"
+    },
+    "34,26": {
+      "principles": [
+        2,
+        28,
+        10,
+        25
+      ],
+      "status": "verified"
+    },
+    "34,27": {
+      "principles": [
+        11,
+        10,
+        1,
+        16
+      ],
+      "status": "verified"
+    },
+    "34,28": {
+      "principles": [
+        10,
+        2,
+        13
+      ],
+      "status": "verified"
+    },
+    "34,29": {
+      "principles": [
+        25,
+        10
+      ],
+      "status": "verified"
+    },
+    "34,30": {
+      "principles": [
+        35,
+        10,
+        2,
+        16
+      ],
+      "status": "verified"
+    },
+    "34,31": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "34,32": {
+      "principles": [
+        1,
+        35,
+        11,
+        10
+      ],
+      "status": "verified"
+    },
+    "34,33": {
+      "principles": [
+        1,
+        12,
+        26,
+        15
+      ],
+      "status": "verified"
+    },
+    "34,34": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "34,35": {
+      "principles": [
+        7,
+        1,
+        4,
+        16
+      ],
+      "status": "verified"
+    },
+    "34,36": {
+      "principles": [
+        35,
+        1,
+        13,
+        11
+      ],
+      "status": "verified"
+    },
+    "34,37": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "34,38": {
+      "principles": [
+        34,
+        35,
+        7,
+        13
+      ],
+      "status": "verified"
+    },
+    "34,39": {
+      "principles": [
+        1,
+        32,
+        10
+      ],
+      "status": "verified"
+    },
+    "35,1": {
+      "principles": [
+        1,
+        6,
+        15,
+        8
+      ],
+      "status": "verified"
+    },
+    "35,2": {
+      "principles": [
+        19,
+        15,
+        29,
+        16
+      ],
+      "status": "verified"
+    },
+    "35,3": {
+      "principles": [
+        35,
+        1,
+        29,
+        2
+      ],
+      "status": "verified"
+    },
+    "35,4": {
+      "principles": [
+        1,
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "35,5": {
+      "principles": [
+        35,
+        30,
+        29,
+        7
+      ],
+      "status": "verified"
+    },
+    "35,6": {
+      "principles": [
+        15,
+        16
+      ],
+      "status": "verified"
+    },
+    "35,7": {
+      "principles": [
+        15,
+        35,
+        29
+      ],
+      "status": "verified"
+    },
+    "35,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "35,9": {
+      "principles": [
+        35,
+        10,
+        14
+      ],
+      "status": "verified"
+    },
+    "35,10": {
+      "principles": [
+        15,
+        17,
+        20
+      ],
+      "status": "verified"
+    },
+    "35,11": {
+      "principles": [
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "35,12": {
+      "principles": [
+        15,
+        37,
+        1,
+        8
+      ],
+      "status": "verified"
+    },
+    "35,13": {
+      "principles": [
+        35,
+        30,
+        14
+      ],
+      "status": "verified"
+    },
+    "35,14": {
+      "principles": [
+        35,
+        3,
+        32,
+        6
+      ],
+      "status": "verified"
+    },
+    "35,15": {
+      "principles": [
+        13,
+        1,
+        35
+      ],
+      "status": "verified"
+    },
+    "35,16": {
+      "principles": [
+        2,
+        16
+      ],
+      "status": "verified"
+    },
+    "35,17": {
+      "principles": [
+        27,
+        2,
+        3,
+        35
+      ],
+      "status": "verified"
+    },
+    "35,18": {
+      "principles": [
+        6,
+        22,
+        26,
+        1
+      ],
+      "status": "verified"
+    },
+    "35,19": {
+      "principles": [
+        19,
+        35,
+        29,
+        13
+      ],
+      "status": "verified"
+    },
+    "35,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "35,21": {
+      "principles": [
+        19,
+        1,
+        29
+      ],
+      "status": "verified"
+    },
+    "35,22": {
+      "principles": [
+        18,
+        15,
+        1
+      ],
+      "status": "verified"
+    },
+    "35,23": {
+      "principles": [
+        15,
+        10,
+        2,
+        13
+      ],
+      "status": "verified"
+    },
+    "35,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "35,25": {
+      "principles": [
+        35,
+        28
+      ],
+      "status": "verified"
+    },
+    "35,26": {
+      "principles": [
+        3,
+        35,
+        15
+      ],
+      "status": "verified"
+    },
+    "35,27": {
+      "principles": [
+        35,
+        13,
+        8,
+        24
+      ],
+      "status": "verified"
+    },
+    "35,28": {
+      "principles": [
+        35,
+        5,
+        1,
+        10
+      ],
+      "status": "verified"
+    },
+    "35,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "35,30": {
+      "principles": [
+        35,
+        11,
+        32,
+        31
+      ],
+      "status": "verified"
+    },
+    "35,31": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "35,32": {
+      "principles": [
+        1,
+        13,
+        31
+      ],
+      "status": "verified"
+    },
+    "35,33": {
+      "principles": [
+        15,
+        34,
+        1,
+        16
+      ],
+      "status": "verified"
+    },
+    "35,34": {
+      "principles": [
+        1,
+        16,
+        7,
+        4
+      ],
+      "status": "verified"
+    },
+    "35,35": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "35,36": {
+      "principles": [
+        15,
+        29,
+        37,
+        28
+      ],
+      "status": "verified"
+    },
+    "35,37": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "35,38": {
+      "principles": [
+        27,
+        34,
+        35
+      ],
+      "status": "verified"
+    },
+    "35,39": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "36,1": {
+      "principles": [
+        26,
+        30,
+        34,
+        36
+      ],
+      "status": "verified"
+    },
+    "36,2": {
+      "principles": [
+        2,
+        26,
+        35,
+        39
+      ],
+      "status": "verified"
+    },
+    "36,3": {
+      "principles": [
+        1,
+        19,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "36,4": {
+      "principles": [
+        26
+      ],
+      "status": "verified"
+    },
+    "36,5": {
+      "principles": [
+        14,
+        1,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "36,6": {
+      "principles": [
+        6,
+        36
+      ],
+      "status": "verified"
+    },
+    "36,7": {
+      "principles": [
+        34,
+        26,
+        6
+      ],
+      "status": "verified"
+    },
+    "36,8": {
+      "principles": [
+        1,
+        16
+      ],
+      "status": "verified"
+    },
+    "36,9": {
+      "principles": [
+        34,
+        10,
+        28
+      ],
+      "status": "verified"
+    },
+    "36,10": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "36,11": {
+      "principles": [
+        19,
+        1,
+        35
+      ],
+      "status": "verified"
+    },
+    "36,12": {
+      "principles": [
+        29,
+        13,
+        28,
+        15
+      ],
+      "status": "verified"
+    },
+    "36,13": {
+      "principles": [
+        2,
+        22,
+        17,
+        19
+      ],
+      "status": "verified"
+    },
+    "36,14": {
+      "principles": [
+        2,
+        13,
+        28
+      ],
+      "status": "verified"
+    },
+    "36,15": {
+      "principles": [
+        10,
+        4,
+        28,
+        15
+      ],
+      "status": "verified"
+    },
+    "36,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "36,17": {
+      "principles": [
+        2,
+        17,
+        13
+      ],
+      "status": "verified"
+    },
+    "36,18": {
+      "principles": [
+        24,
+        17,
+        13
+      ],
+      "status": "verified"
+    },
+    "36,19": {
+      "principles": [
+        27,
+        2,
+        29,
+        28
+      ],
+      "status": "verified"
+    },
+    "36,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "36,21": {
+      "principles": [
+        20,
+        19,
+        30,
+        34
+      ],
+      "status": "verified"
+    },
+    "36,22": {
+      "principles": [
+        10,
+        35,
+        13,
+        2
+      ],
+      "status": "verified"
+    },
+    "36,23": {
+      "principles": [
+        35,
+        10,
+        28,
+        29
+      ],
+      "status": "verified"
+    },
+    "36,24": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "36,25": {
+      "principles": [
+        6,
+        29
+      ],
+      "status": "verified"
+    },
+    "36,26": {
+      "principles": [
+        13,
+        3,
+        27,
+        10
+      ],
+      "status": "verified"
+    },
+    "36,27": {
+      "principles": [
+        13,
+        35,
+        1
+      ],
+      "status": "verified"
+    },
+    "36,28": {
+      "principles": [
+        2,
+        26,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "36,29": {
+      "principles": [
+        26,
+        24,
+        32
+      ],
+      "status": "verified"
+    },
+    "36,30": {
+      "principles": [
+        22,
+        19,
+        29,
+        40
+      ],
+      "status": "verified"
+    },
+    "36,31": {
+      "principles": [
+        19,
+        1
+      ],
+      "status": "verified"
+    },
+    "36,32": {
+      "principles": [
+        27,
+        26,
+        1,
+        13
+      ],
+      "status": "verified"
+    },
+    "36,33": {
+      "principles": [
+        27,
+        9,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "36,34": {
+      "principles": [
+        1,
+        13
+      ],
+      "status": "verified"
+    },
+    "36,35": {
+      "principles": [
+        29,
+        15,
+        28,
+        37
+      ],
+      "status": "verified"
+    },
+    "36,36": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "36,37": {
+      "principles": [
+        15,
+        10,
+        37,
+        28
+      ],
+      "status": "verified"
+    },
+    "36,38": {
+      "principles": [
+        15,
+        1,
+        24
+      ],
+      "status": "verified"
+    },
+    "36,39": {
+      "principles": [
+        12,
+        17,
+        28
+      ],
+      "status": "verified"
+    },
+    "37,1": {
+      "principles": [
+        27,
+        26,
+        28,
+        13
+      ],
+      "status": "verified"
+    },
+    "37,2": {
+      "principles": [
+        6,
+        13,
+        28,
+        1
+      ],
+      "status": "verified"
+    },
+    "37,3": {
+      "principles": [
+        16,
+        17,
+        26,
+        24
+      ],
+      "status": "verified"
+    },
+    "37,4": {
+      "principles": [
+        26
+      ],
+      "status": "verified"
+    },
+    "37,5": {
+      "principles": [
+        2,
+        13,
+        18,
+        17
+      ],
+      "status": "verified"
+    },
+    "37,6": {
+      "principles": [
+        2,
+        39,
+        30,
+        16
+      ],
+      "status": "verified"
+    },
+    "37,7": {
+      "principles": [
+        29,
+        1,
+        4,
+        16
+      ],
+      "status": "verified"
+    },
+    "37,8": {
+      "principles": [
+        2,
+        18,
+        26,
+        31
+      ],
+      "status": "verified"
+    },
+    "37,9": {
+      "principles": [
+        3,
+        4,
+        16,
+        35
+      ],
+      "status": "verified"
+    },
+    "37,10": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "37,11": {
+      "principles": [
+        35,
+        36,
+        37,
+        32
+      ],
+      "status": "verified"
+    },
+    "37,12": {
+      "principles": [
+        27,
+        13,
+        1,
+        39
+      ],
+      "status": "verified"
+    },
+    "37,13": {
+      "principles": [
+        11,
+        22,
+        39,
+        30
+      ],
+      "status": "verified"
+    },
+    "37,14": {
+      "principles": [
+        27,
+        3,
+        15,
+        28
+      ],
+      "status": "verified"
+    },
+    "37,15": {
+      "principles": [
+        19,
+        29,
+        39,
+        25
+      ],
+      "status": "verified"
+    },
+    "37,16": {
+      "principles": [
+        25,
+        34,
+        6,
+        35
+      ],
+      "status": "verified"
+    },
+    "37,17": {
+      "principles": [
+        3,
+        27,
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "37,18": {
+      "principles": [
+        2,
+        24,
+        26
+      ],
+      "status": "verified"
+    },
+    "37,19": {
+      "principles": [
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "37,20": {
+      "principles": [
+        19,
+        35,
+        16
+      ],
+      "status": "verified"
+    },
+    "37,21": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "37,22": {
+      "principles": [
+        35,
+        3,
+        15,
+        19
+      ],
+      "status": "verified"
+    },
+    "37,23": {
+      "principles": [
+        1,
+        18,
+        10,
+        24
+      ],
+      "status": "verified"
+    },
+    "37,24": {
+      "principles": [
+        35,
+        33,
+        27,
+        22
+      ],
+      "status": "verified"
+    },
+    "37,25": {
+      "principles": [
+        18,
+        28,
+        32,
+        9
+      ],
+      "status": "verified"
+    },
+    "37,26": {
+      "principles": [
+        3,
+        27,
+        29,
+        18
+      ],
+      "status": "verified"
+    },
+    "37,27": {
+      "principles": [
+        27,
+        40,
+        28,
+        8
+      ],
+      "status": "verified"
+    },
+    "37,28": {
+      "principles": [
+        26,
+        24,
+        32,
+        28
+      ],
+      "status": "verified"
+    },
+    "37,29": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "37,30": {
+      "principles": [
+        22,
+        19,
+        29,
+        28
+      ],
+      "status": "verified"
+    },
+    "37,31": {
+      "principles": [
+        2,
+        21
+      ],
+      "status": "verified"
+    },
+    "37,32": {
+      "principles": [
+        5,
+        28,
+        11,
+        29
+      ],
+      "status": "verified"
+    },
+    "37,33": {
+      "principles": [
+        2,
+        5
+      ],
+      "status": "verified"
+    },
+    "37,34": {
+      "principles": [
+        12,
+        26
+      ],
+      "status": "verified"
+    },
+    "37,35": {
+      "principles": [
+        1,
+        15
+      ],
+      "status": "verified"
+    },
+    "37,36": {
+      "principles": [
+        15,
+        10,
+        37,
+        28
+      ],
+      "status": "verified"
+    },
+    "37,37": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "37,38": {
+      "principles": [
+        34,
+        21
+      ],
+      "status": "verified"
+    },
+    "37,39": {
+      "principles": [
+        35,
+        18
+      ],
+      "status": "verified"
+    },
+    "38,1": {
+      "principles": [
+        28,
+        26,
+        18,
+        35
+      ],
+      "status": "verified"
+    },
+    "38,2": {
+      "principles": [
+        28,
+        26,
+        35,
+        10
+      ],
+      "status": "verified"
+    },
+    "38,3": {
+      "principles": [
+        14,
+        13,
+        17,
+        28
+      ],
+      "status": "verified"
+    },
+    "38,4": {
+      "principles": [
+        23
+      ],
+      "status": "verified"
+    },
+    "38,5": {
+      "principles": [
+        17,
+        14,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,6": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "38,7": {
+      "principles": [
+        35,
+        13,
+        16
+      ],
+      "status": "verified"
+    },
+    "38,8": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "38,9": {
+      "principles": [
+        28,
+        10
+      ],
+      "status": "verified"
+    },
+    "38,10": {
+      "principles": [
+        2,
+        35
+      ],
+      "status": "verified"
+    },
+    "38,11": {
+      "principles": [
+        13,
+        35
+      ],
+      "status": "verified"
+    },
+    "38,12": {
+      "principles": [
+        15,
+        32,
+        1,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,13": {
+      "principles": [
+        18,
+        1
+      ],
+      "status": "verified"
+    },
+    "38,14": {
+      "principles": [
+        25,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,15": {
+      "principles": [
+        6,
+        9
+      ],
+      "status": "verified"
+    },
+    "38,16": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "38,17": {
+      "principles": [
+        26,
+        2,
+        19
+      ],
+      "status": "verified"
+    },
+    "38,18": {
+      "principles": [
+        8,
+        32,
+        19
+      ],
+      "status": "verified"
+    },
+    "38,19": {
+      "principles": [
+        2,
+        32,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,20": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "38,21": {
+      "principles": [
+        28,
+        2,
+        27
+      ],
+      "status": "verified"
+    },
+    "38,22": {
+      "principles": [
+        23,
+        28
+      ],
+      "status": "verified"
+    },
+    "38,23": {
+      "principles": [
+        35,
+        10,
+        18,
+        5
+      ],
+      "status": "verified"
+    },
+    "38,24": {
+      "principles": [
+        35,
+        33
+      ],
+      "status": "verified"
+    },
+    "38,25": {
+      "principles": [
+        24,
+        28,
+        35,
+        30
+      ],
+      "status": "verified"
+    },
+    "38,26": {
+      "principles": [
+        35,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,27": {
+      "principles": [
+        11,
+        27,
+        32
+      ],
+      "status": "verified"
+    },
+    "38,28": {
+      "principles": [
+        28,
+        26,
+        10,
+        34
+      ],
+      "status": "verified"
+    },
+    "38,29": {
+      "principles": [
+        28,
+        26,
+        18,
+        23
+      ],
+      "status": "verified"
+    },
+    "38,30": {
+      "principles": [
+        2,
+        33
+      ],
+      "status": "verified"
+    },
+    "38,31": {
+      "principles": [
+        2
+      ],
+      "status": "verified"
+    },
+    "38,32": {
+      "principles": [
+        1,
+        26,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,33": {
+      "principles": [
+        1,
+        12,
+        34,
+        3
+      ],
+      "status": "verified"
+    },
+    "38,34": {
+      "principles": [
+        1,
+        35,
+        13
+      ],
+      "status": "verified"
+    },
+    "38,35": {
+      "principles": [
+        27,
+        4,
+        1,
+        35
+      ],
+      "status": "verified"
+    },
+    "38,36": {
+      "principles": [
+        15,
+        24,
+        10
+      ],
+      "status": "verified"
+    },
+    "38,37": {
+      "principles": [
+        34,
+        27,
+        25
+      ],
+      "status": "verified"
+    },
+    "38,38": {
+      "principles": [],
+      "status": "not_applicable"
+    },
+    "38,39": {
+      "principles": [
+        5,
+        12,
+        35,
+        26
+      ],
+      "status": "verified"
+    },
+    "39,1": {
+      "principles": [
+        35,
+        26,
+        24,
+        37
+      ],
+      "status": "verified"
+    },
+    "39,2": {
+      "principles": [
+        28,
+        27,
+        15,
+        3
+      ],
+      "status": "verified"
+    },
+    "39,3": {
+      "principles": [
+        18,
+        4,
+        28,
+        38
+      ],
+      "status": "verified"
+    },
+    "39,4": {
+      "principles": [
+        30,
+        7,
+        14,
+        26
+      ],
+      "status": "verified"
+    },
+    "39,5": {
+      "principles": [
+        10,
+        26,
+        34,
+        31
+      ],
+      "status": "verified"
+    },
+    "39,6": {
+      "principles": [
+        10,
+        35,
+        17,
+        7
+      ],
+      "status": "verified"
+    },
+    "39,7": {
+      "principles": [
+        2,
+        6,
+        34,
+        10
+      ],
+      "status": "verified"
+    },
+    "39,8": {
+      "principles": [
+        35,
+        37,
+        10,
+        2
+      ],
+      "status": "verified"
+    },
+    "39,9": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "39,10": {
+      "principles": [
+        28,
+        15,
+        10,
+        36
+      ],
+      "status": "verified"
+    },
+    "39,11": {
+      "principles": [
+        10,
+        37,
+        14
+      ],
+      "status": "verified"
+    },
+    "39,12": {
+      "principles": [
+        14,
+        10,
+        34,
+        40
+      ],
+      "status": "verified"
+    },
+    "39,13": {
+      "principles": [
+        35,
+        3,
+        22,
+        39
+      ],
+      "status": "verified"
+    },
+    "39,14": {
+      "principles": [
+        29,
+        28,
+        10,
+        18
+      ],
+      "status": "verified"
+    },
+    "39,15": {
+      "principles": [
+        35,
+        10,
+        2,
+        18
+      ],
+      "status": "verified"
+    },
+    "39,16": {
+      "principles": [
+        20,
+        10,
+        16,
+        38
+      ],
+      "status": "verified"
+    },
+    "39,17": {
+      "principles": [
+        35,
+        21,
+        28,
+        10
+      ],
+      "status": "verified"
+    },
+    "39,18": {
+      "principles": [
+        26,
+        17,
+        19,
+        1
+      ],
+      "status": "verified"
+    },
+    "39,19": {
+      "principles": [
+        35,
+        10,
+        38,
+        19
+      ],
+      "status": "verified"
+    },
+    "39,20": {
+      "principles": [
+        1
+      ],
+      "status": "verified"
+    },
+    "39,21": {
+      "principles": [
+        35,
+        20,
+        10
+      ],
+      "status": "verified"
+    },
+    "39,22": {
+      "principles": [
+        28,
+        10,
+        29,
+        35
+      ],
+      "status": "verified"
+    },
+    "39,23": {
+      "principles": [
+        28,
+        10,
+        35,
+        23
+      ],
+      "status": "verified"
+    },
+    "39,24": {
+      "principles": [
+        13,
+        15,
+        23
+      ],
+      "status": "verified"
+    },
+    "39,25": {
+      "principles": [],
+      "status": "empty_verified"
+    },
+    "39,26": {
+      "principles": [
+        35,
+        38
+      ],
+      "status": "verified"
+    },
+    "39,27": {
+      "principles": [
+        1,
+        35,
+        10,
+        38
+      ],
+      "status": "verified"
+    },
+    "39,28": {
+      "principles": [
+        1,
+        10,
+        34,
+        28
+      ],
+      "status": "verified"
+    },
+    "39,29": {
+      "principles": [
+        18,
+        10,
+        32,
+        1
+      ],
+      "status": "verified"
+    },
+    "39,30": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "39,31": {
+      "principles": [
+        35,
+        22,
+        18,
+        39
+      ],
+      "status": "verified"
+    },
+    "39,32": {
+      "principles": [
+        35,
+        28,
+        2,
+        24
+      ],
+      "status": "verified"
+    },
+    "39,33": {
+      "principles": [],
+      "status": "unverified",
+      "note": "disputed_between_1973_table_and_triz40_pytriz"
+    },
+    "39,34": {
+      "principles": [
+        1,
+        32,
+        10,
+        25
+      ],
+      "status": "verified"
+    },
+    "39,35": {
+      "principles": [
+        1,
+        35,
+        28,
+        37
+      ],
+      "status": "verified"
+    },
+    "39,36": {
+      "principles": [
+        12,
+        17,
+        28,
+        24
+      ],
+      "status": "verified"
+    },
+    "39,37": {
+      "principles": [
+        35,
+        18,
+        27,
+        2
+      ],
+      "status": "verified"
+    },
+    "39,38": {
+      "principles": [
+        5,
+        12,
+        35,
+        26
+      ],
+      "status": "verified"
+    },
+    "39,39": {
+      "principles": [],
+      "status": "not_applicable"
+    }
+  }
+}

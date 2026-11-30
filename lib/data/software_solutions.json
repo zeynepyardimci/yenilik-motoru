@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "description": "Software engineering solution catalog mapped to TRIZ inventive principles",
+    "version": "1.0"
+  },
+  "solutions": [
+    {
+      "id": "caching",
+      "label": "Önbellekleme (Caching)",
+      "description": "Sık erişilen veri veya kararları önceden hesaplayıp önbellekte tutma",
+      "principle_ids": [10, 34]
+    },
+    {
+      "id": "modularization",
+      "label": "Modülerleştirme ve Ayrıştırma",
+      "description": "Büyük ve karmaşık yapıları bağımsız, küçük modüllere bölme",
+      "principle_ids": [1, 2]
+    },
+    {
+      "id": "async_queue",
+      "label": "Asenkron Mesaj Kuyruğu / Middleware",
+      "description": "İş yükünü kuyruk üzerinden asenkron işleyerek darboğazları azaltma",
+      "principle_ids": [24, 17]
+    },
+    {
+      "id": "circuit_breaker",
+      "label": "Circuit Breaker ve Fallback",
+      "description": "Hata ve aşırı yük durumunda önceden tanımlı güvenli geri dönüş sağlama",
+      "principle_ids": [11, 23]
+    },
+    {
+      "id": "adaptive_scaling",
+      "label": "Dinamik Parametre ve Adaptif Ölçekleme",
+      "description": "Yük ve gecikme durumuna göre çalışma parametrelerini dinamik ayarlama",
+      "principle_ids": [15, 35]
+    },
+    {
+      "id": "replication_cdn",
+      "label": "Replikasyon ve Okuma Kopyaları",
+      "description": "Okuma trafiğini dağıtmak için hafif kopyalar kullanma",
+      "principle_ids": [26, 4]
+    },
+    {
+      "id": "automated_triage",
+      "label": "Otomatik Sınıflandırma (System 1)",
+      "description": "Tekrarlayan kararları düşük gecikmeli yapılandırılmış modele yönlendirme",
+      "principle_ids": [28, 21]
+    },
+    {
+      "id": "other",
+      "label": "Diğer",
+      "description": "Yukarıdaki çözüm adaylarının dışında kalan yaklaşım",
+      "principle_ids": []
+    }
+  ]
+}
