@@ -1,0 +1,27 @@
+name: Ruby CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby 3.4
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: false
+
+      - name: Verify Ruby version
+        run: ruby -v
+
+      - name: Run full Minitest suite (offline)
+        run: ruby -Ilib -Itest -e 'Dir.glob("test/test_*.rb").sort.each { |f| require File.join(Dir.pwd, f) }'

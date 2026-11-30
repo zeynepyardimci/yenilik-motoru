@@ -1,5 +1,7 @@
 # Yenilik Motoru – Software Engineering Innovation Engine
 
+![Ruby CI](https://github.com/zeynepyardimci/yenilik-motoru/actions/workflows/ruby-ci.yml/badge.svg?branch=main)
+
 **Yenilik Motoru**, yazılım mühendisliği ve teknik sistem tasarımında karşılaşılan karmaşık mühendislik çelişkilerini sistematik olarak çözmek üzere tasarlanmış, **Ruby 3.4** tabanlı bir komut satırı (CLI) akıl yürütme ve karar destek motorudur.
 
 Uygulama, Sovyet mucit Genrikh Altshuller tarafından geliştirilen **TRIZ (Teoriya Resheniya Izobretatelskikh Zadach)** metodolojisinin 39×39 Çelişki Matrisi ve 40 Yenilik Prensibi'ni, modern **System 1 Decision API** (TypeSafe Jev ve OpenRouter) olasılık dağılımlarıyla birleştirir. Kullanıcı ile yapay zekâ modelinin bağımsız kararlarını karşılaştırarak olasılık temelli bir puanlama ve karne sunar.
