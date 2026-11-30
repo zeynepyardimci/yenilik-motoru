@@ -40,6 +40,20 @@ class ResponseNormalizer
     )
   end
 
+  # Normalize a Gemini Decisions API response.
+  # Response structure matches TypeSafe/OpenRouter: answers.decision.{choice,probabilities,confidence}.
+  # Auth header differs (x-goog-api-key) but response schema is identical to other providers.
+  def self.normalize_gemini(raw_body, expected_options:, question_key: "decision", latency_ms: nil, model: nil)
+    normalize_choice_response(
+      raw_body,
+      provider: "gemini",
+      expected_options: expected_options,
+      question_key: question_key,
+      latency_ms: latency_ms,
+      default_model: model
+    )
+  end
+
   def self.normalize_choice_response(raw_body, provider:, expected_options:, question_key:, latency_ms:, default_model:)
     if raw_body.nil? || raw_body.to_s.strip.empty?
       return DecisionOutcome.new(

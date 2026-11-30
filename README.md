@@ -133,7 +133,7 @@ speedOn/
    ```
 2. **Depoyu klonlayın veya proje dizinine geçin:**
    ```bash
-   cd c:/Users/Acer/OneDrive/Masaüstü/speedOn
+   cd yenilik-motoru
    ```
 3. Projede hiçbir harici gem kullanılmadığından herhangi bir paket yükleme adımı (`bundle install`) bulunmamaktadır.
 
@@ -143,15 +143,17 @@ speedOn/
 
 API anahtarları yalnızca ortam değişkenlerinden okunur; kaynak kodda veya depoda asla saklanmaz.
 
-İki farklı karar sağlayıcısı desteklenmektedir:
+Üç farklı karar sağlayıcısı desteklenmektedir:
 
 | Değişken | Açıklama | Varsayılan Değer | Örnek Değer |
 | :--- | :--- | :--- | :--- |
-| `DECISION_PROVIDER` | Kullanılacak karar sağlayıcısı (`typesafe` veya `openrouter`) | `typesafe` | `typesafe` |
+| `DECISION_PROVIDER` | Kullanılacak karar sağlayıcısı (`typesafe`, `openrouter` veya `gemini`) | `typesafe` | `gemini` |
 | `JEV_API_KEY` | TypeSafe Jev API anahtarı | *(Zorunlu - typesafe için)* | `jev_live_...` |
 | `JEV_MODEL` | TypeSafe model adı | `jev-latest` | `jev-latest` |
 | `OPENROUTER_API_KEY`| OpenRouter API anahtarı | *(Zorunlu - openrouter için)*| `sk-or-v1-...` |
 | `OPENROUTER_MODEL`  | OpenRouter model adı | `~typesafe/jev-latest` | `typesafe/jev-1.14` |
+| `GEMINI_API_KEY`    | Google Gemini API anahtarı | *(Zorunlu - gemini için)* | `AIzaSy...` |
+| `GEMINI_MODEL`      | Gemini model adı | `gemini-decision-1` | `gemini-decision-1` |
 | `DECISION_TIMEOUT`  | HTTP istek zaman aşımı (saniye) | `10` | `10` |
 | `NO_COLOR`          | Renkli ANSI çıktılarını kapatma | *(Tanımsız)* | `1` |
 
@@ -186,6 +188,30 @@ $env:OPENROUTER_API_KEY="your-openrouter-api-key"
 $env:OPENROUTER_MODEL="~typesafe/jev-latest"
 $env:DECISION_TIMEOUT="10"
 ```
+
+### 3. Ücretsiz Sağlayıcı: Google Gemini Decisions API
+
+Google Gemini Decisions API, **kredi kartı gerektirmeksizin** Google AI Studio üzerinden ücretsiz API anahtarıyla kullanılabilir. Türkiye'den erişim desteklenmektedir.
+
+**API Anahtarı Alma:** [aistudio.google.com](https://aistudio.google.com) → *Get API key* → *Create API key*
+
+```bash
+# Linux / macOS
+export DECISION_PROVIDER=gemini
+export GEMINI_API_KEY="your-gemini-api-key"
+export GEMINI_MODEL="gemini-decision-1"
+export DECISION_TIMEOUT=10
+
+# Windows PowerShell
+$env:DECISION_PROVIDER="gemini"
+$env:GEMINI_API_KEY="your-gemini-api-key"
+$env:GEMINI_MODEL="gemini-decision-1"
+$env:DECISION_TIMEOUT="10"
+```
+
+**Ücretsiz Katman Limitleri:** 200 istek/dakika · 10.000 istek/gün · Sıfır çıktı tokeni (Decision API metin üretmez)
+
+> **Veri Gizliliği:** Ücretsiz katmanda gönderilen promptlar Google tarafından model geliştirme amacıyla kullanılabilir. Üretim ortamında ya da hassas veriyle çalışırken ücretli katmana geçmeyi değerlendirin.
 
 > **Güvenlik Notu:** Canlı ortam değişkenlerini `.env.example` dosyasından kopyalayarak oluşturacağınız `.env` dosyasında tutabilirsiniz. `.gitignore` dosyası `.env` dosyalarını Git takibinden otomatik olarak dışlar.
 
@@ -406,6 +432,9 @@ ruby -Itest test/test_contradiction_matrix.rb
 # TypeSafe ve OpenRouter istemci testleri
 ruby -Itest test/test_typesafe_client.rb
 ruby -Itest test/test_openrouter_client.rb
+
+# Gemini istemci testleri
+ruby -Itest test/test_gemini_client.rb
 
 # Terminal ve Scoreboard arayüz testleri
 ruby -Itest test/test_terminal.rb

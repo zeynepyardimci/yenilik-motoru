@@ -33,8 +33,16 @@ class DecisionClient
         timeout: timeout,
         http_client: http_client
       )
+    when "gemini"
+      require_relative "gemini_client"
+      GeminiClient.new(
+        api_key: fetch_optional_env(env, "GEMINI_API_KEY"),
+        model: env.fetch("GEMINI_MODEL", GeminiClient::DEFAULT_MODEL),
+        timeout: timeout,
+        http_client: http_client
+      )
     else
-      raise ArgumentError, "Unsupported DECISION_PROVIDER: #{provider.inspect}. Expected 'typesafe' or 'openrouter'."
+      raise ArgumentError, "Unsupported DECISION_PROVIDER: #{provider.inspect}. Expected 'typesafe', 'openrouter', or 'gemini'."
     end
   end
 
